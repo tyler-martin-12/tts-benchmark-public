@@ -1,0 +1,28 @@
+{
+  "real_contexts": {
+    "description": "Contrast the Brazilian currency reading of real with the ordinary adjective reading.",
+    "items": [
+      {
+        "id": "real_01",
+        "text": "The Brazilian real weakened against the dollar."
+      },
+      {
+        "id": "real_02",
+        "text": "The real reason inflation persists is structural."
+      }
+    ]
+  },
+  "units_300m": {
+    "description": "Contrast 300m as metres with 300m as million using the same written token.",
+    "items": [
+      {
+        "id": "units_01",
+        "text": "The tower stands 300m above the river."
+      },
+      {
+        "id": "units_02",
+        "text": "The fund manages $300m in assets."
+      }
+    ]
+  }
+}

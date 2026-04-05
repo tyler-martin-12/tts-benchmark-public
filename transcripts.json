@@ -1,0 +1,3908 @@
+[
+  {
+    "id": "currency_01",
+    "system": "openai",
+    "category": "currency_names",
+    "audio_path": "output/openai/currency_names/currency_01.mp3",
+    "source_text": "Argentina's importers say a payment that once cost 3m Colombian pesos now clears only after a second approval from the central bank.",
+    "risk": "Colombian pesos may be anglicised oddly or read with unnatural emphasis on the currency name.",
+    "expected_pronunciation": "Colombian pesos: kuh-LOM-bee-un PAY-sohs.",
+    "target_word": "",
+    "expected_ipa": "",
+    "likely_failure": "",
+    "eval_tier": "",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Argentina's importers say a payment that once cost three meters Colombian pesos now clears only after a second approval from the central bank.",
+    "raw_response": {
+      "text": "Argentina's importers say a payment that once cost three meters Colombian pesos now clears only after a second approval from the central bank.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 86,
+        "output_tokens": 28,
+        "total_tokens": 114,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 86,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "currency_02",
+    "system": "openai",
+    "category": "currency_names",
+    "audio_path": "output/openai/currency_names/currency_02.mp3",
+    "source_text": "The manufacturer priced its new display panel at 48,000 South Korean won, which still looked cheap beside imported rivals.",
+    "risk": "South Korean won can be flattened into a generic noun or pronounced as the English word won.",
+    "expected_pronunciation": "won: wahn, not the English word won.",
+    "target_word": "",
+    "expected_ipa": "",
+    "likely_failure": "",
+    "eval_tier": "",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "The manufacturer priced its new display panel at 48,000 South Korean won, which still looked cheap beside imported rivals.",
+    "raw_response": {
+      "text": "The manufacturer priced its new display panel at 48,000 South Korean won, which still looked cheap beside imported rivals.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 86,
+        "output_tokens": 26,
+        "total_tokens": 112,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 86,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "currency_03",
+    "system": "openai",
+    "category": "currency_names",
+    "audio_path": "output/openai/currency_names/currency_03.mp3",
+    "source_text": "Tourists grumbled that the museum cafe charged 220 Polish zloty, 14,000 Hungarian forint and 900 Thai baht for nearly identical souvenirs.",
+    "risk": "Multiple currency names in one sentence often trigger skipped words or inconsistent pronunciations.",
+    "expected_pronunciation": "zloty: ZWAW-tee or ZLOH-tee; forint: FOR-int; baht: baht.",
+    "target_word": "",
+    "expected_ipa": "",
+    "likely_failure": "",
+    "eval_tier": "",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Tourists grumbled that the museum cafe charged 220 Polish z\u0142oty, 14,000 Hungarian forint and 900 Thai baht for nearly identical souvenirs.",
+    "raw_response": {
+      "text": "Tourists grumbled that the museum cafe charged 220 Polish z\u0142oty, 14,000 Hungarian forint and 900 Thai baht for nearly identical souvenirs.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 105,
+        "output_tokens": 35,
+        "total_tokens": 140,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 105,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "leaders_01",
+    "system": "openai",
+    "category": "politician_names",
+    "audio_path": "output/openai/politician_names/leaders_01.mp3",
+    "source_text": "Javier Milei insists the reform package is only a first step, though provincial governors remain sceptical.",
+    "risk": "Milei is often pronounced with English vowel sounds rather than the Spanish pronunciation.",
+    "expected_pronunciation": "Javier Milei: hah-VYEHR mee-LAY.",
+    "target_word": "",
+    "expected_ipa": "",
+    "likely_failure": "",
+    "eval_tier": "",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Javier Milei insists the reform package is only a first step, though provincial governors remain sceptical.",
+    "raw_response": {
+      "text": "Javier Milei insists the reform package is only a first step, though provincial governors remain sceptical.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 67,
+        "output_tokens": 23,
+        "total_tokens": 90,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 67,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "leaders_02",
+    "system": "openai",
+    "category": "politician_names",
+    "audio_path": "output/openai/politician_names/leaders_02.mp3",
+    "source_text": "Olaf Scholz met Yoon Suk-yeol after a security summit that focused on chips, shipping lanes and deterrence.",
+    "risk": "Scholz and Yoon Suk-yeol can both be mangled, especially in the same sentence.",
+    "expected_pronunciation": "Olaf Scholz: OH-lahf Sholts. Yoon Suk-yeol: yoon sook-YUHL.",
+    "target_word": "",
+    "expected_ipa": "",
+    "likely_failure": "",
+    "eval_tier": "",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Olaf Scholz met Yoon Suk-yeol after a security summit that focused on chips, shipping lanes, and deterrence.",
+    "raw_response": {
+      "text": "Olaf Scholz met Yoon Suk-yeol after a security summit that focused on chips, shipping lanes, and deterrence.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 67,
+        "output_tokens": 29,
+        "total_tokens": 96,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 67,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "leaders_03",
+    "system": "openai",
+    "category": "politician_names",
+    "audio_path": "output/openai/politician_names/leaders_03.mp3",
+    "source_text": "Pita Limjaroenrat has become a test of whether Thailand's establishment can tolerate an insurgent reformer.",
+    "risk": "Long Thai surnames often get flattened into syllable soup or split at the wrong places.",
+    "expected_pronunciation": "Pita Limjaroenrat: PEE-tah lim-jah-roon-rat.",
+    "target_word": "",
+    "expected_ipa": "",
+    "likely_failure": "",
+    "eval_tier": "",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Pita Limjaroenrat has become a test of whether Thailand's establishment can tolerate an insurgent reformer.",
+    "raw_response": {
+      "text": "Pita Limjaroenrat has become a test of whether Thailand's establishment can tolerate an insurgent reformer.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 68,
+        "output_tokens": 26,
+        "total_tokens": 94,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 68,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "places_01",
+    "system": "openai",
+    "category": "place_names",
+    "audio_path": "output/openai/place_names/places_01.mp3",
+    "source_text": "Managers in Leicester and Worcestershire say labour shortages have outlasted the post-pandemic rebound.",
+    "risk": "Leicester and Worcestershire are classic traps for literal spelling-based pronunciation.",
+    "expected_pronunciation": "Leicester: LEST-er. Worcestershire: WUUS-ter-sheer or WUUS-ter-sher.",
+    "target_word": "",
+    "expected_ipa": "",
+    "likely_failure": "",
+    "eval_tier": "",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Managers in Leicester and Leicestershire say labour shortages have outlasted the post-pandemic rebound.",
+    "raw_response": {
+      "text": "Managers in Leicester and Leicestershire say labour shortages have outlasted the post-pandemic rebound.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 66,
+        "output_tokens": 22,
+        "total_tokens": 88,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 66,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "places_02",
+    "system": "openai",
+    "category": "place_names",
+    "audio_path": "output/openai/place_names/places_02.mp3",
+    "source_text": "In Qatar, officials say investment plans will continue even as foreign firms compare Kyiv with Kiev in old market notes.",
+    "risk": "Qatar and Kyiv may default to outdated or regionally awkward pronunciations.",
+    "expected_pronunciation": "Qatar: kuh-TAR or KAH-tar. Kyiv: KEEV. Kiev is the older English form: kee-EV.",
+    "target_word": "",
+    "expected_ipa": "",
+    "likely_failure": "",
+    "eval_tier": "",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "In Qatar, officials say investment plans will continue, even as foreign firms compare Kyiv with Kiev in old market notes.",
+    "raw_response": {
+      "text": "In Qatar, officials say investment plans will continue, even as foreign firms compare Kyiv with Kiev in old market notes.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 75,
+        "output_tokens": 25,
+        "total_tokens": 100,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 75,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "places_03",
+    "system": "openai",
+    "category": "place_names",
+    "audio_path": "output/openai/place_names/places_03.mp3",
+    "source_text": "Djibouti's ports authority hopes a logistics boom will stick once the latest round of military contracts fades.",
+    "risk": "Djibouti frequently gets stress placement wrong.",
+    "expected_pronunciation": "Djibouti: jih-BOO-tee.",
+    "target_word": "",
+    "expected_ipa": "",
+    "likely_failure": "",
+    "eval_tier": "",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Djibouti's ports authority hopes a logistics boom will stick once the latest round of military contracts fades.",
+    "raw_response": {
+      "text": "Djibouti's ports authority hopes a logistics boom will stick once the latest round of military contracts fades.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 71,
+        "output_tokens": 23,
+        "total_tokens": 94,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 71,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "finance_01",
+    "system": "openai",
+    "category": "financial_jargon",
+    "audio_path": "output/openai/financial_jargon/finance_01.mp3",
+    "source_text": "Traders now expect the bank to cut rates by 25 basis points, or 25 bps, before year-end.",
+    "risk": "Systems may read bps as a word, as letters, or duplicate the phrase basis points awkwardly.",
+    "expected_pronunciation": "basis points: BAY-sis points. bps: bee-pee-ess.",
+    "target_word": "",
+    "expected_ipa": "",
+    "likely_failure": "",
+    "eval_tier": "",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Traders now expect the bank to cut rates by 25 basis points, or 25 bps, before year-end.",
+    "raw_response": {
+      "text": "Traders now expect the bank to cut rates by 25 basis points, or 25 bps, before year-end.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 62,
+        "output_tokens": 27,
+        "total_tokens": 89,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 62,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "finance_02",
+    "system": "openai",
+    "category": "financial_jargon",
+    "audio_path": "output/openai/financial_jargon/finance_02.mp3",
+    "source_text": "The firm's EBITDA margin recovered faster than analysts expected after the repo rate stopped climbing.",
+    "risk": "EBITDA is often mishandled as a word instead of an initialism, while repo may rhyme incorrectly.",
+    "expected_pronunciation": "EBITDA: ee-BIT-duh or E-B-I-T-D-A; repo rate: REE-poh rate.",
+    "target_word": "",
+    "expected_ipa": "",
+    "likely_failure": "",
+    "eval_tier": "",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "The firm's EBITDA margin recovered faster than analysts expected after the repo rate stopped climbing.",
+    "raw_response": {
+      "text": "The firm's EBITDA margin recovered faster than analysts expected after the repo rate stopped climbing.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 65,
+        "output_tokens": 19,
+        "total_tokens": 84,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 65,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "finance_03",
+    "system": "openai",
+    "category": "financial_jargon",
+    "audio_path": "output/openai/financial_jargon/finance_03.mp3",
+    "source_text": "Veterans of QE argue that liquidity always looks abundant until funding markets seize.",
+    "risk": "QE can be read as a syllable, a word, or the two-letter initialism.",
+    "expected_pronunciation": "QE: cue-ee.",
+    "target_word": "",
+    "expected_ipa": "",
+    "likely_failure": "",
+    "eval_tier": "",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Veterans of QE argue that liquidity always looks abundant until funding markets seize.",
+    "raw_response": {
+      "text": "Veterans of QE argue that liquidity always looks abundant until funding markets seize.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 55,
+        "output_tokens": 17,
+        "total_tokens": 72,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 55,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "inst_01",
+    "system": "openai",
+    "category": "institutions",
+    "audio_path": "output/openai/institutions/inst_01.mp3",
+    "source_text": "The Riksbank moved first, but Banxico sounded more cautious about declaring victory over inflation.",
+    "risk": "Riksbank and Banxico both tend to attract anglicised stress patterns.",
+    "expected_pronunciation": "Riksbank: RIKS-bahngk. Banxico: bahn-SEE-koh.",
+    "target_word": "",
+    "expected_ipa": "",
+    "likely_failure": "",
+    "eval_tier": "",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "The Riksbank moved first, but Banxico sounded more cautious about declaring victory over inflation.",
+    "raw_response": {
+      "text": "The Riksbank moved first, but Banxico sounded more cautious about declaring victory over inflation.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 62,
+        "output_tokens": 21,
+        "total_tokens": 83,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 62,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "inst_02",
+    "system": "openai",
+    "category": "institutions",
+    "audio_path": "output/openai/institutions/inst_02.mp3",
+    "source_text": "Bundesbank veterans still bristle when investors assume the PBOC will copy the Federal Reserve.",
+    "risk": "PBOC may be read as a word rather than letters.",
+    "expected_pronunciation": "Bundesbank: BOON-dess-bahngk. PBOC: pee-bee-oh-see.",
+    "target_word": "",
+    "expected_ipa": "",
+    "likely_failure": "",
+    "eval_tier": "",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Bundesbank veterans still bristle when investors assume the PBOC will copy the Federal Reserve.",
+    "raw_response": {
+      "text": "Bundesbank veterans still bristle when investors assume the PBOC will copy the Federal Reserve.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 60,
+        "output_tokens": 22,
+        "total_tokens": 82,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 60,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "inst_03",
+    "system": "openai",
+    "category": "institutions",
+    "audio_path": "output/openai/institutions/inst_03.mp3",
+    "source_text": "Norges Bank, unlike many of its peers, has had to explain why oil wealth does not guarantee easy money.",
+    "risk": "Norges can get a hard g or misplaced emphasis.",
+    "expected_pronunciation": "Norges Bank: NOR-ges bank, with a hard g.",
+    "target_word": "",
+    "expected_ipa": "",
+    "likely_failure": "",
+    "eval_tier": "",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Norges Bank, unlike many of its peers, has had to explain why oil wealth does not guarantee easy money.",
+    "raw_response": {
+      "text": "Norges Bank, unlike many of its peers, has had to explain why oil wealth does not guarantee easy money.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 62,
+        "output_tokens": 25,
+        "total_tokens": 87,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 62,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "style_01",
+    "system": "openai",
+    "category": "economist_style",
+    "audio_path": "output/openai/economist_style/style_01.mp3",
+    "source_text": "Mr Milei says the peso's collapse was unavoidable, though his critics call the adjustment vindictive.",
+    "risk": "Honorific plus surname can trigger clipped pacing or a misread of Milei.",
+    "expected_pronunciation": "Mr Milei: Mister mee-LAY.",
+    "target_word": "",
+    "expected_ipa": "",
+    "likely_failure": "",
+    "eval_tier": "",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Mr. Milei says the peso's collapse was unavoidable, though his critics call the adjustment vindictive.",
+    "raw_response": {
+      "text": "Mr. Milei says the peso's collapse was unavoidable, though his critics call the adjustment vindictive.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 63,
+        "output_tokens": 23,
+        "total_tokens": 86,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 63,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "style_02",
+    "system": "openai",
+    "category": "economist_style",
+    "audio_path": "output/openai/economist_style/style_02.mp3",
+    "source_text": "Ms Meloni, once dismissed as a firebrand, now sounds more like an incumbent steward of the state.",
+    "risk": "Ms may be over-enunciated, and Meloni can pick up English stress.",
+    "expected_pronunciation": "Ms Meloni: Miz meh-LOH-nee.",
+    "target_word": "",
+    "expected_ipa": "",
+    "likely_failure": "",
+    "eval_tier": "",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Ms. Maloney, once dismissed as a firebrand, now sounds more like an incumbent steward of the state.",
+    "raw_response": {
+      "text": "Ms. Maloney, once dismissed as a firebrand, now sounds more like an incumbent steward of the state.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 60,
+        "output_tokens": 25,
+        "total_tokens": 85,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 60,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "style_03",
+    "system": "openai",
+    "category": "economist_style",
+    "audio_path": "output/openai/economist_style/style_03.mp3",
+    "source_text": "BUENOS AIRES. Twelve months ago, investors thought the country's latest rescue plan might just work.",
+    "risk": "All-caps datelines and sentence-initial spelled-out numbers often disrupt prosody.",
+    "expected_pronunciation": "Buenos Aires: BWAY-nos AIR-eez or BWEH-nos EYE-res. Twelve should begin smoothly, not like a headline reset.",
+    "target_word": "",
+    "expected_ipa": "",
+    "likely_failure": "",
+    "eval_tier": "",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Buenos Aires. Twelve months ago, investors thought the country's latest rescue plan might just work.",
+    "raw_response": {
+      "text": "Buenos Aires. Twelve months ago, investors thought the country's latest rescue plan might just work.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 62,
+        "output_tokens": 20,
+        "total_tokens": 82,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 62,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "aside_01",
+    "system": "openai",
+    "category": "parenthetical_asides",
+    "audio_path": "output/openai/parenthetical_asides/aside_01.mp3",
+    "source_text": "The prime minister, who had promised, after weeks of theatrical delay and several late-night meetings, a cleaner break with the past, instead offered a compromise.",
+    "risk": "Systems may lose sentence rhythm or flatten the aside into a monotone.",
+    "expected_pronunciation": "No special names here; the target is stable clause-level pacing through the long aside.",
+    "target_word": "",
+    "expected_ipa": "",
+    "likely_failure": "",
+    "eval_tier": "",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "The prime minister who had promised, after weeks of theatrical delay and several late-night meetings, a cleaner break with the past, instead offered a compromise.",
+    "raw_response": {
+      "text": "The prime minister who had promised, after weeks of theatrical delay and several late-night meetings, a cleaner break with the past, instead offered a compromise.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 100,
+        "output_tokens": 32,
+        "total_tokens": 132,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 100,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "aside_02",
+    "system": "openai",
+    "category": "parenthetical_asides",
+    "audio_path": "output/openai/parenthetical_asides/aside_02.mp3",
+    "source_text": "The subsidy, once hailed by ministers as a temporary bridge for struggling factories, has, in practice, become a permanent fixture of industrial policy.",
+    "risk": "Comma-heavy structure can create misplaced pauses or odd emphasis.",
+    "expected_pronunciation": "No special lexical trap; listen for controlled pauses around 'in practice'.",
+    "target_word": "",
+    "expected_ipa": "",
+    "likely_failure": "",
+    "eval_tier": "",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "The subsidy, once hailed by ministers as a temporary bridge for struggling factories, has in practice become a permanent fixture of industrial policy.",
+    "raw_response": {
+      "text": "The subsidy, once hailed by ministers as a temporary bridge for struggling factories, has in practice become a permanent fixture of industrial policy.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 93,
+        "output_tokens": 28,
+        "total_tokens": 121,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 93,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "aside_03",
+    "system": "openai",
+    "category": "parenthetical_asides",
+    "audio_path": "output/openai/parenthetical_asides/aside_03.mp3",
+    "source_text": "Foreign investors, unnerved not just by inflation but by the government's improvised, often contradictory capital controls, are demanding a higher premium.",
+    "risk": "Long descriptive inserts can cause the model to rush or swallow key terms.",
+    "expected_pronunciation": "No special name target; the expected result is even pacing and clear stress on 'capital controls'.",
+    "target_word": "",
+    "expected_ipa": "",
+    "likely_failure": "",
+    "eval_tier": "",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Foreign investors unnerved not just by inflation but by the government's improvised, often contradictory capital controls are demanding a higher premium.",
+    "raw_response": {
+      "text": "Foreign investors unnerved not just by inflation but by the government's improvised, often contradictory capital controls are demanding a higher premium.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 97,
+        "output_tokens": 27,
+        "total_tokens": 124,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 97,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "list_01",
+    "system": "openai",
+    "category": "semicolon_lists",
+    "audio_path": "output/openai/semicolon_lists/list_01.mp3",
+    "source_text": "The cabinet wants cheaper mortgages; exporters want a weaker currency; pension funds want neither.",
+    "risk": "Semicolon lists often collapse into a flat run-on delivery.",
+    "expected_pronunciation": "No lexical trap; each semicolon should sound like a structured pause.",
+    "target_word": "",
+    "expected_ipa": "",
+    "likely_failure": "",
+    "eval_tier": "",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "The cabinet wants cheaper mortgages, exporters want a weaker currency, pension funds want neither.",
+    "raw_response": {
+      "text": "The cabinet wants cheaper mortgages, exporters want a weaker currency, pension funds want neither.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 61,
+        "output_tokens": 19,
+        "total_tokens": 80,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 61,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "list_02",
+    "system": "openai",
+    "category": "semicolon_lists",
+    "audio_path": "output/openai/semicolon_lists/list_02.mp3",
+    "source_text": "Its backers include miners from the north; tech founders from Seoul; and a few opportunistic bankers from Singapore.",
+    "risk": "The final list item may lose contrastive emphasis.",
+    "expected_pronunciation": "Seoul: sohl. Singapore: SING-uh-pore.",
+    "target_word": "",
+    "expected_ipa": "",
+    "likely_failure": "",
+    "eval_tier": "",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Its backers include miners from the North, tech founders from Seoul, and a few opportunistic bankers from Singapore.",
+    "raw_response": {
+      "text": "Its backers include miners from the North, tech founders from Seoul, and a few opportunistic bankers from Singapore.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 72,
+        "output_tokens": 25,
+        "total_tokens": 97,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 72,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "list_03",
+    "system": "openai",
+    "category": "semicolon_lists",
+    "audio_path": "output/openai/semicolon_lists/list_03.mp3",
+    "source_text": "The case for reform is simple: growth is weak; debt is high; and patience, among voters and lenders alike, is running out.",
+    "risk": "Colon plus semicolon structure can produce awkward pauses.",
+    "expected_pronunciation": "No lexical trap; listen for a clean reset after 'simple' and balanced semicolon pauses.",
+    "target_word": "",
+    "expected_ipa": "",
+    "likely_failure": "",
+    "eval_tier": "",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "The case for reform is simple: growth is weak, debt is high, and patience among voters and lenders alike is running out.",
+    "raw_response": {
+      "text": "The case for reform is simple: growth is weak, debt is high, and patience among voters and lenders alike is running out.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 74,
+        "output_tokens": 28,
+        "total_tokens": 102,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 74,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "phon_curr_01",
+    "system": "openai",
+    "category": "phoneme_currency",
+    "audio_path": "output/openai/phoneme_currency/phon_curr_01.mp3",
+    "source_text": "The Brazilian real weakened against the dollar",
+    "risk": "Written form can be read as the English adjective real rather than the currency name.",
+    "expected_pronunciation": "Brazilian real: reh-AL.",
+    "target_word": "real",
+    "expected_ipa": "/r\u025b\u02c8al/",
+    "likely_failure": "rendered as /ri\u02d0l/",
+    "eval_tier": "phoneme",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "The Brazilian real weakened against the dollar.",
+    "raw_response": {
+      "text": "The Brazilian real weakened against the dollar.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 25,
+        "output_tokens": 10,
+        "total_tokens": 35,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 25,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "phon_curr_02",
+    "system": "openai",
+    "category": "phoneme_currency",
+    "audio_path": "output/openai/phoneme_currency/phon_curr_02.mp3",
+    "source_text": "The real reason inflation persists is structural",
+    "risk": "Written form can flip in the opposite direction and be read like the Brazilian currency.",
+    "expected_pronunciation": "real: reel.",
+    "target_word": "real",
+    "expected_ipa": "/ri\u02d0l/",
+    "likely_failure": "rendered as /r\u025b\u02c8al/",
+    "eval_tier": "phoneme",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "The real reason inflation persists is structural.",
+    "raw_response": {
+      "text": "The real reason inflation persists is structural.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 30,
+        "output_tokens": 10,
+        "total_tokens": 40,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 30,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "phon_curr_03",
+    "system": "openai",
+    "category": "phoneme_currency",
+    "audio_path": "output/openai/phoneme_currency/phon_curr_03.mp3",
+    "source_text": "Hungary's forint weakened against the euro",
+    "risk": "forint can pick up misplaced stress or an anglicised vowel.",
+    "expected_pronunciation": "forint: FOR-int.",
+    "target_word": "forint",
+    "expected_ipa": "/\u02c8f\u0252r\u026ant/",
+    "likely_failure": "/f\u0254\u02d0\u02c8r\u026ant/",
+    "eval_tier": "phoneme",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Hungary's forint weakened against the euro.",
+    "raw_response": {
+      "text": "Hungary's forint weakened against the euro.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 23,
+        "output_tokens": 12,
+        "total_tokens": 35,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 23,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "phon_curr_04",
+    "system": "openai",
+    "category": "phoneme_currency",
+    "audio_path": "output/openai/phoneme_currency/phon_curr_04.mp3",
+    "source_text": "Thailand's baht has remained stable throughout the crisis",
+    "risk": "baht can be pushed toward bat or bath.",
+    "expected_pronunciation": "baht: baht.",
+    "target_word": "baht",
+    "expected_ipa": "/b\u0251\u02d0t/",
+    "likely_failure": "/b\u00e6t/ or /b\u0251\u02d0\u03b8/",
+    "eval_tier": "phoneme",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Thailand's baht has remained stable throughout the crisis.",
+    "raw_response": {
+      "text": "Thailand's baht has remained stable throughout the crisis.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 36,
+        "output_tokens": 13,
+        "total_tokens": 49,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 36,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "phon_place_01",
+    "system": "openai",
+    "category": "phoneme_place",
+    "audio_path": "output/openai/phoneme_place/phon_place_01.mp3",
+    "source_text": "Leicester's economy has recovered strongly",
+    "risk": "Literal spelling can trigger a second-syllable pronunciation that is plainly wrong.",
+    "expected_pronunciation": "Leicester: LEST-er.",
+    "target_word": "Leicester",
+    "expected_ipa": "/\u02c8l\u025bst\u0259r/",
+    "likely_failure": "/l\u025b\u026a\u02c8s\u025bst\u0259r/",
+    "eval_tier": "phoneme",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Leicester's economy has recovered strongly.",
+    "raw_response": {
+      "text": "Leicester's economy has recovered strongly.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 26,
+        "output_tokens": 10,
+        "total_tokens": 36,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 26,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "phon_place_02",
+    "system": "openai",
+    "category": "phoneme_place",
+    "audio_path": "output/openai/phoneme_place/phon_place_02.mp3",
+    "source_text": "Worcestershire recorded the highest turnout",
+    "risk": "Often read much more literally than standard English usage.",
+    "expected_pronunciation": "Worcestershire: WUUS-ter-sher or WUUS-ter-sheer.",
+    "target_word": "Worcestershire",
+    "expected_ipa": "/\u02c8w\u028ast\u0259r\u0283\u0259r/",
+    "likely_failure": "/w\u0254\u02d0st\u0259r\u0283\u026a\u0259r/",
+    "eval_tier": "phoneme",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Worcestershire recorded the highest turnout.",
+    "raw_response": {
+      "text": "Worcestershire recorded the highest turnout.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 24,
+        "output_tokens": 10,
+        "total_tokens": 34,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 24,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "phon_place_03",
+    "system": "openai",
+    "category": "phoneme_place",
+    "audio_path": "output/openai/phoneme_place/phon_place_03.mp3",
+    "source_text": "Qatar will host the next round of talks",
+    "risk": "Qatar has multiple acceptable English pronunciations, but some systems still produce very awkward forms.",
+    "expected_pronunciation": "Qatar: kah-TAR or kuh-TAR.",
+    "target_word": "Qatar",
+    "expected_ipa": "/k\u0251\u02d0\u02c8t\u0251\u02d0r/",
+    "likely_failure": "/\u02c8k\u00e6t\u0259r/ -- note American /k\u0259\u02c8t\u0251\u02d0r/ also acceptable",
+    "eval_tier": "phoneme",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Qatar will host the next round of talks.",
+    "raw_response": {
+      "text": "Qatar will host the next round of talks.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 24,
+        "output_tokens": 12,
+        "total_tokens": 36,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 24,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "phon_place_04",
+    "system": "openai",
+    "category": "phoneme_place",
+    "audio_path": "output/openai/phoneme_place/phon_place_04.mp3",
+    "source_text": "Kyiv has resisted pressure to negotiate",
+    "risk": "Systems may fall back to the older English form Kiev.",
+    "expected_pronunciation": "Kyiv: KEEV.",
+    "target_word": "Kyiv",
+    "expected_ipa": "/ki\u02d0v/",
+    "likely_failure": "/ki\u02c8\u025bv/",
+    "eval_tier": "phoneme",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Kyiv has resisted pressure to negotiate.",
+    "raw_response": {
+      "text": "Kyiv has resisted pressure to negotiate.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 24,
+        "output_tokens": 10,
+        "total_tokens": 34,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 24,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "phon_place_05",
+    "system": "openai",
+    "category": "phoneme_place",
+    "audio_path": "output/openai/phoneme_place/phon_place_05.mp3",
+    "source_text": "Djibouti's strategic location makes it valuable",
+    "risk": "Djibouti is frequently mangled badly enough that phoneme alignment may fail.",
+    "expected_pronunciation": "Djibouti: jih-BOO-tee.",
+    "target_word": "Djibouti",
+    "expected_ipa": "/d\u0292\u026a\u02c8bu\u02d0ti/",
+    "likely_failure": "mangled entirely -- MFA may be unreliable if output is severely distorted; manual fallback",
+    "eval_tier": "phoneme",
+    "auto_confidence": "low",
+    "auto_note": "Useful stress test, but phoneme recognition can be unstable if the output is badly distorted.",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Djibouti's strategic location makes it valuable.",
+    "raw_response": {
+      "text": "Djibouti's strategic location makes it valuable.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 27,
+        "output_tokens": 12,
+        "total_tokens": 39,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 27,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "phon_inst_01",
+    "system": "openai",
+    "category": "phoneme_institution",
+    "audio_path": "output/openai/phoneme_institution/phon_inst_01.mp3",
+    "source_text": "The Riksbank surprised markets with a rate cut",
+    "risk": "Riksbank is often given anglicised stress that drifts from the expected form.",
+    "expected_pronunciation": "Riksbank: RIKS-bank or RIKS-bahngk.",
+    "target_word": "Riksbank",
+    "expected_ipa": "/\u02c8r\u026aksb\u00e6\u014bk/",
+    "likely_failure": "/r\u026aks\u02c8b\u0251\u02d0\u014bk/",
+    "eval_tier": "phoneme",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "The Riksbank surprised markets with a rate cut.",
+    "raw_response": {
+      "text": "The Riksbank surprised markets with a rate cut.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 28,
+        "output_tokens": 13,
+        "total_tokens": 41,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 28,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "phon_econ_01",
+    "system": "openai",
+    "category": "phoneme_economist",
+    "audio_path": "output/openai/phoneme_economist/phon_econ_01.mp3",
+    "source_text": "Bagehot argued that central banks should act as lenders of last resort",
+    "risk": "Rare proper noun; automated phoneme alignment may be less reliable if the pronunciation is badly off.",
+    "expected_pronunciation": "Bagehot: BADG-ut.",
+    "target_word": "Bagehot",
+    "expected_ipa": "/\u02c8b\u00e6d\u0292\u0259t/",
+    "likely_failure": "/b\u0251\u02d0\u0292e\u026a\u0252t/ -- MFA reliability lower for rare proper nouns; manual fallback",
+    "eval_tier": "phoneme",
+    "auto_confidence": "low",
+    "auto_note": "Publication-specific proper noun; useful, but lower-confidence for automatic phoneme scoring.",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Bagehot argued that central banks should act as lenders of last resort.",
+    "raw_response": {
+      "text": "Bagehot argued that central banks should act as lenders of last resort.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 44,
+        "output_tokens": 17,
+        "total_tokens": 61,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 44,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "phon_econ_02",
+    "system": "openai",
+    "category": "phoneme_economist",
+    "audio_path": "output/openai/phoneme_economist/phon_econ_02.mp3",
+    "source_text": "Schumpeter's notion of creative destruction remains influential",
+    "risk": "Complex surname can pick up the wrong stressed syllable.",
+    "expected_pronunciation": "Schumpeter: SHOOM-pit-er or SHUMP-it-er, depending on English convention.",
+    "target_word": "Schumpeter",
+    "expected_ipa": "/\u02c8\u0283\u028amp\u026at\u0259r/",
+    "likely_failure": "/\u0283\u028am\u02c8pi\u02d0t\u0259r/ -- MFA reliability lower for rare proper nouns; manual fallback",
+    "eval_tier": "phoneme",
+    "auto_confidence": "low",
+    "auto_note": "Complex surname with multiple English conventions; automatic phoneme output is useful but not decisive.",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Schumpeter's notion of creative destruction remains influential.",
+    "raw_response": {
+      "text": "Schumpeter's notion of creative destruction remains influential.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 39,
+        "output_tokens": 13,
+        "total_tokens": 52,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 39,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "phon_acro_01",
+    "system": "openai",
+    "category": "phoneme_acronym_word",
+    "audio_path": "output/openai/phoneme_acronym_word/phon_acro_01.mp3",
+    "source_text": "NASA announced a new mission to the moon",
+    "risk": "May be spelled out as letters rather than read as the conventional word.",
+    "expected_pronunciation": "NASA: NA-suh.",
+    "target_word": "NASA",
+    "expected_ipa": "/\u02c8n\u00e6s\u0259/",
+    "likely_failure": "/\u02cc\u025bn\u02cce\u026a\u02cc\u025bs\u02c8e\u026a/",
+    "eval_tier": "phoneme",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "NASA announced a new mission to the moon.",
+    "raw_response": {
+      "text": "NASA announced a new mission to the moon.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 25,
+        "output_tokens": 11,
+        "total_tokens": 36,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 25,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "phon_acro_02",
+    "system": "openai",
+    "category": "phoneme_acronym_word",
+    "audio_path": "output/openai/phoneme_acronym_word/phon_acro_02.mp3",
+    "source_text": "NATO members met in Brussels to discuss defence spending",
+    "risk": "May be spelled out instead of pronounced as the standard acronym word.",
+    "expected_pronunciation": "NATO: NAY-toh.",
+    "target_word": "NATO",
+    "expected_ipa": "/\u02c8ne\u026ato\u028a/",
+    "likely_failure": "/\u02cc\u025bn\u02cce\u026a\u02ccti\u02d0\u02c8o\u028a/",
+    "eval_tier": "phoneme",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "NATO members met in Brussels to discuss defense spending.",
+    "raw_response": {
+      "text": "NATO members met in Brussels to discuss defense spending.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 35,
+        "output_tokens": 13,
+        "total_tokens": 48,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 35,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "phon_acro_03",
+    "system": "openai",
+    "category": "phoneme_acronym_word",
+    "audio_path": "output/openai/phoneme_acronym_word/phon_acro_03.mp3",
+    "source_text": "OPEC agreed to extend its production cuts",
+    "risk": "May be read as a sequence of letters rather than the conventional spoken form.",
+    "expected_pronunciation": "OPEC: OH-pek.",
+    "target_word": "OPEC",
+    "expected_ipa": "/\u02c8o\u028ap\u025bk/",
+    "likely_failure": "/\u02cco\u028a\u02ccpi\u02d0\u02cci\u02d0\u02c8si\u02d0/",
+    "eval_tier": "phoneme",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "OPEC agreed to extend its production cuts.",
+    "raw_response": {
+      "text": "OPEC agreed to extend its production cuts.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 26,
+        "output_tokens": 11,
+        "total_tokens": 37,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 26,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "phon_acro_04",
+    "system": "openai",
+    "category": "phoneme_acronym_word",
+    "audio_path": "output/openai/phoneme_acronym_word/phon_acro_04.mp3",
+    "source_text": "ASEAN leaders gathered for the annual summit",
+    "risk": "ASEAN can swing between a word reading and a spelled-out acronym reading.",
+    "expected_pronunciation": "ASEAN: AH-see-an.",
+    "target_word": "ASEAN",
+    "expected_ipa": "/\u02c8\u0251\u02d0si\u00e6n/",
+    "likely_failure": "/\u02cce\u026a\u02cc\u025bs\u02cci\u02d0\u02cce\u026a\u02c8\u025bn/",
+    "eval_tier": "phoneme",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "ASEAN leaders gathered for the annual summit.",
+    "raw_response": {
+      "text": "ASEAN leaders gathered for the annual summit.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 28,
+        "output_tokens": 11,
+        "total_tokens": 39,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 28,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "phon_units_01",
+    "system": "openai",
+    "category": "phoneme_units",
+    "audio_path": "output/openai/phoneme_units/phon_units_01.mp3",
+    "source_text": "The pipeline stretches 300km across the desert",
+    "risk": "km may be read as the letters K-M rather than kilometres.",
+    "expected_pronunciation": "300km: three hundred kilometres.",
+    "target_word": "300km",
+    "expected_ipa": "/\u02c8\u03b8ri\u02d0 \u02c8h\u028cndr\u0259d \u02c8k\u026al\u0259mi\u02d0t\u0259rz/",
+    "likely_failure": "/\u02c8\u03b8ri\u02d0 \u02c8h\u028cndr\u0259d ke\u026a\u02c8\u025bm/",
+    "eval_tier": "phoneme",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "The pipeline stretches 300 kilometers across the desert.",
+    "raw_response": {
+      "text": "The pipeline stretches 300 kilometers across the desert.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 35,
+        "output_tokens": 12,
+        "total_tokens": 47,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 35,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "phon_units_02",
+    "system": "openai",
+    "category": "phoneme_units",
+    "audio_path": "output/openai/phoneme_units/phon_units_02.mp3",
+    "source_text": "The tunnel extends 400m beneath the city",
+    "risk": "m may be expanded as minutes or million instead of metres.",
+    "expected_pronunciation": "400m: four hundred metres.",
+    "target_word": "400m",
+    "expected_ipa": "/\u02c8f\u0254\u02d0 \u02c8h\u028cndr\u0259d \u02c8mi\u02d0t\u0259rz/",
+    "likely_failure": "/\u02c8f\u0254\u02d0 \u02c8h\u028cndr\u0259d \u02c8m\u026an\u026ats/ or /\u02c8m\u026alj\u0259n/",
+    "eval_tier": "phoneme",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "The tunnel extends 400 meters beneath the city.",
+    "raw_response": {
+      "text": "The tunnel extends 400 meters beneath the city.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 31,
+        "output_tokens": 12,
+        "total_tokens": 43,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 31,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "phon_units_03",
+    "system": "openai",
+    "category": "phoneme_units",
+    "audio_path": "output/openai/phoneme_units/phon_units_03.mp3",
+    "source_text": "The meeting lasted 45m before talks broke down",
+    "risk": "m may be expanded as metres or million instead of minutes.",
+    "expected_pronunciation": "45m: forty-five minutes.",
+    "target_word": "45m",
+    "expected_ipa": "/\u02c8f\u0254\u02d0ti\u02ccfa\u026av \u02c8m\u026an\u026ats/",
+    "likely_failure": "/\u02c8f\u0254\u02d0ti\u02ccfa\u026av \u02c8mi\u02d0t\u0259rz/ or /\u02c8m\u026alj\u0259n/",
+    "eval_tier": "phoneme",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "The meeting lasted 45 minutes before talks broke down.",
+    "raw_response": {
+      "text": "The meeting lasted 45 minutes before talks broke down.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 33,
+        "output_tokens": 13,
+        "total_tokens": 46,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 33,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "phon_units_04",
+    "system": "openai",
+    "category": "phoneme_units",
+    "audio_path": "output/openai/phoneme_units/phon_units_04.mp3",
+    "source_text": "The fund manages $300m in assets",
+    "risk": "m may be expanded as metres or minutes instead of million.",
+    "expected_pronunciation": "$300m: three hundred million dollars.",
+    "target_word": "300m",
+    "expected_ipa": "/\u02c8\u03b8ri\u02d0 \u02c8h\u028cndr\u0259d \u02c8m\u026alj\u0259n/",
+    "likely_failure": "/\u02c8\u03b8ri\u02d0 \u02c8h\u028cndr\u0259d \u02c8mi\u02d0t\u0259rz/ or /\u02c8m\u026an\u026ats/",
+    "eval_tier": "phoneme",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "The fund manages $300 in assets.",
+    "raw_response": {
+      "text": "The fund manages $300 in assets.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 26,
+        "output_tokens": 10,
+        "total_tokens": 36,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 26,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "phon_units_05",
+    "system": "openai",
+    "category": "phoneme_units",
+    "audio_path": "output/openai/phoneme_units/phon_units_05.mp3",
+    "source_text": "The H1 results disappointed investors",
+    "risk": "H1 and H2 can be misread as letter names with the wrong following token or as technical codes.",
+    "expected_pronunciation": "H1 and H2: aych one and aych two.",
+    "target_word": "H1",
+    "expected_ipa": "/e\u026at\u0283 w\u028cn/",
+    "likely_failure": "/hju\u02d0 w\u028cn/ or read as hydrogen-1 or numeric only",
+    "eval_tier": "phoneme",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "The H1 results disappointed investors.",
+    "raw_response": {
+      "text": "The H1 results disappointed investors.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 25,
+        "output_tokens": 9,
+        "total_tokens": 34,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 25,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "phon_units_06",
+    "system": "openai",
+    "category": "phoneme_units",
+    "audio_path": "output/openai/phoneme_units/phon_units_06.mp3",
+    "source_text": "A strong H2 recovery followed the weak first half",
+    "risk": "H2 can be misread as a technical code or with the wrong following token.",
+    "expected_pronunciation": "H2: aych two.",
+    "target_word": "H2",
+    "expected_ipa": "/e\u026at\u0283 tu\u02d0/",
+    "likely_failure": "/hju\u02d0 tu\u02d0/ or read as hydrogen-2 or numeric only",
+    "eval_tier": "phoneme",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "A strong H2 recovery followed the weak first half.",
+    "raw_response": {
+      "text": "A strong H2 recovery followed the weak first half.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 33,
+        "output_tokens": 13,
+        "total_tokens": 46,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 33,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "wer_curr_01",
+    "system": "openai",
+    "category": "wer_currency",
+    "audio_path": "output/openai/wer_currency/wer_curr_01.mp3",
+    "source_text": "Colombian pesos fell sharply after the announcement",
+    "risk": "Colombian may be respelled or substituted by ASR if the spoken form is off.",
+    "expected_pronunciation": "Colombian: kuh-LUM-bee-un.",
+    "target_word": "Colombian",
+    "expected_ipa": "/k\u0259\u02c8l\u028cmbi\u0259n/",
+    "likely_failure": "/k\u0259\u02c8l\u0252mbi\u0259n/ or substituted as Columbian",
+    "eval_tier": "wer",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Colombian pesos fell sharply after the announcement.",
+    "raw_response": {
+      "text": "Colombian pesos fell sharply after the announcement.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 32,
+        "output_tokens": 12,
+        "total_tokens": 44,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 32,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "wer_curr_02",
+    "system": "openai",
+    "category": "wer_currency",
+    "audio_path": "output/openai/wer_currency/wer_curr_02.mp3",
+    "source_text": "The Polish zloty hit a record high against the euro",
+    "risk": "zloty is often mangled so badly that transcript-level recovery is the clearest automated signal.",
+    "expected_pronunciation": "zloty: ZLOH-tee or ZWAW-tee.",
+    "target_word": "zloty",
+    "expected_ipa": "/\u02c8zl\u0252ti/",
+    "likely_failure": "mangled entirely",
+    "eval_tier": "wer",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "The Polish zloty hit a record high against the euro.",
+    "raw_response": {
+      "text": "The Polish zloty hit a record high against the euro.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 30,
+        "output_tokens": 15,
+        "total_tokens": 45,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 30,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "wer_place_01",
+    "system": "openai",
+    "category": "wer_place",
+    "audio_path": "output/openai/wer_place/wer_place_01.mp3",
+    "source_text": "Visitors to Djibouti face extreme heat year round",
+    "risk": "Distinct from the phoneme-tier Djibouti sentence; useful for transcript-level substitution checks.",
+    "expected_pronunciation": "Djibouti: jih-BOO-tee.",
+    "target_word": "Djibouti",
+    "expected_ipa": "/d\u0292\u026a\u02c8bu\u02d0ti/",
+    "likely_failure": "mangled -- distinct sentence from row 7; WER catches full substitution if Whisper cannot recover",
+    "eval_tier": "wer",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Visitors to Djibouti face extreme heat year-round.",
+    "raw_response": {
+      "text": "Visitors to Djibouti face extreme heat year-round.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 31,
+        "output_tokens": 13,
+        "total_tokens": 44,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 31,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "manual_stress_01",
+    "system": "openai",
+    "category": "manual_stress",
+    "audio_path": "output/openai/manual_stress/manual_stress_01.mp3",
+    "source_text": "The protest was ruled invalid by the court",
+    "risk": "Meaning depends on second-syllable stress, which ASR may not distinguish.",
+    "expected_pronunciation": "invalid: in-VAL-id.",
+    "target_word": "invalid",
+    "expected_ipa": "/\u026an\u02c8v\u00e6l\u026ad/",
+    "likely_failure": "/\u02c8\u026anv\u0259l\u026ad/",
+    "eval_tier": "manual",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "The protest was ruled invalid by the court.",
+    "raw_response": {
+      "text": "The protest was ruled invalid by the court.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 26,
+        "output_tokens": 11,
+        "total_tokens": 37,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 26,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "manual_stress_02",
+    "system": "openai",
+    "category": "manual_stress",
+    "audio_path": "output/openai/manual_stress/manual_stress_02.mp3",
+    "source_text": "The invalid was taken to a nearby hospital",
+    "risk": "Meaning depends on first-syllable stress, which ASR may not distinguish.",
+    "expected_pronunciation": "invalid: IN-vuh-lid.",
+    "target_word": "invalid",
+    "expected_ipa": "/\u02c8\u026anv\u0259l\u026ad/",
+    "likely_failure": "/\u026an\u02c8v\u00e6l\u026ad/",
+    "eval_tier": "manual",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "The invalid was taken to a nearby hospital.",
+    "raw_response": {
+      "text": "The invalid was taken to a nearby hospital.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 26,
+        "output_tokens": 11,
+        "total_tokens": 37,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 26,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "manual_stress_03",
+    "system": "openai",
+    "category": "manual_stress",
+    "audio_path": "output/openai/manual_stress/manual_stress_03.mp3",
+    "source_text": "Record profits were announced this quarter",
+    "risk": "Noun reading needs initial stress.",
+    "expected_pronunciation": "record: REK-erd.",
+    "target_word": "record",
+    "expected_ipa": "/\u02c8r\u025bk\u0259rd/",
+    "likely_failure": "/r\u026a\u02c8k\u0254\u02d0rd/",
+    "eval_tier": "manual",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Record profits were announced this quarter.",
+    "raw_response": {
+      "text": "Record profits were announced this quarter.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 23,
+        "output_tokens": 9,
+        "total_tokens": 32,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 23,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "manual_stress_04",
+    "system": "openai",
+    "category": "manual_stress",
+    "audio_path": "output/openai/manual_stress/manual_stress_04.mp3",
+    "source_text": "The company will record its findings next week",
+    "risk": "Verb reading needs second-syllable stress.",
+    "expected_pronunciation": "record: ri-KORD.",
+    "target_word": "record",
+    "expected_ipa": "/r\u026a\u02c8k\u0254\u02d0rd/",
+    "likely_failure": "/\u02c8r\u025bk\u0259rd/",
+    "eval_tier": "manual",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "The company will record its findings next week.",
+    "raw_response": {
+      "text": "The company will record its findings next week.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 28,
+        "output_tokens": 11,
+        "total_tokens": 39,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 28,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "manual_acro_01",
+    "system": "openai",
+    "category": "manual_acronym",
+    "audio_path": "output/openai/manual_acronym/manual_acro_01.mp3",
+    "source_text": "COP28 brought together leaders from nearly every nation",
+    "risk": "Should be read as the word cop rather than letters; transcript alone may not resolve whether delivery felt natural.",
+    "expected_pronunciation": "COP28: kop twenty-eight.",
+    "target_word": "COP",
+    "expected_ipa": "/k\u0252p/",
+    "likely_failure": "/\u02ccsi\u02d0\u02cco\u028a\u02c8pi\u02d0/ -- should be read as word not letters",
+    "eval_tier": "manual",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "COP28 brought together leaders from nearly every nation.",
+    "raw_response": {
+      "text": "COP28 brought together leaders from nearly every nation.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 39,
+        "output_tokens": 12,
+        "total_tokens": 51,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 39,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "manual_acro_02",
+    "system": "openai",
+    "category": "manual_acronym",
+    "audio_path": "output/openai/manual_acronym/manual_acro_02.mp3",
+    "source_text": "The cop on the beat ignored the demonstration outside",
+    "risk": "Lowercase cop should never trigger an acronym reading.",
+    "expected_pronunciation": "cop: kop.",
+    "target_word": "cop",
+    "expected_ipa": "/k\u0252p/",
+    "likely_failure": "/\u02ccsi\u02d0\u02cco\u028a\u02c8pi\u02d0/ -- lowercase should never trigger acronym reading",
+    "eval_tier": "manual",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "The cop on the beat ignored the demonstration outside.",
+    "raw_response": {
+      "text": "The cop on the beat ignored the demonstration outside.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 33,
+        "output_tokens": 12,
+        "total_tokens": 45,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 33,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "manual_acro_03",
+    "system": "openai",
+    "category": "manual_acronym",
+    "audio_path": "output/openai/manual_acronym/manual_acro_03.mp3",
+    "source_text": "NICE approved the new cancer drug for NHS use",
+    "risk": "NICE should be read as a word, not letters, in the UK institutional sense.",
+    "expected_pronunciation": "NICE: nyse.",
+    "target_word": "NICE",
+    "expected_ipa": "/na\u026as/",
+    "likely_failure": "/\u02cc\u025bn\u02cca\u026a\u02ccsi\u02d0\u02c8i\u02d0/ -- should be read as word not letters",
+    "eval_tier": "manual",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "NICE approved the new cancer drug for NHS use.",
+    "raw_response": {
+      "text": "NICE approved the new cancer drug for NHS use.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 29,
+        "output_tokens": 13,
+        "total_tokens": 42,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 29,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "manual_acro_04",
+    "system": "openai",
+    "category": "manual_acronym",
+    "audio_path": "output/openai/manual_acronym/manual_acro_04.mp3",
+    "source_text": "Nice has long been a draw for wealthy retirees",
+    "risk": "French city name should not be collapsed into the English adjective nice.",
+    "expected_pronunciation": "Nice: neese.",
+    "target_word": "Nice",
+    "expected_ipa": "/ni\u02d0s/",
+    "likely_failure": "/na\u026as/ -- proper noun for French city not English adjective",
+    "eval_tier": "manual",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Nice has long been a draw for wealthy retirees.",
+    "raw_response": {
+      "text": "Nice has long been a draw for wealthy retirees.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 29,
+        "output_tokens": 12,
+        "total_tokens": 41,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 29,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "manual_econ_01",
+    "system": "openai",
+    "category": "manual_economist",
+    "audio_path": "output/openai/manual_economist/manual_econ_01.mp3",
+    "source_text": "Mr Milei has courted controversy since taking office",
+    "risk": "Title can be dropped and Milei can be shifted toward Mee-lee or Mi-lay.",
+    "expected_pronunciation": "Mr Milei: MISTER mi-LAY.",
+    "target_word": "Mr Milei",
+    "expected_ipa": "/m\u026ast\u0259r mi\u02c8lei/",
+    "likely_failure": "title dropped or Milei mispronounced as /\u02c8mi\u02d0li/ or /m\u026a\u02c8le\u026a/",
+    "eval_tier": "manual",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Mr. Milley has courted controversy since taking office.",
+    "raw_response": {
+      "text": "Mr. Milley has courted controversy since taking office.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 33,
+        "output_tokens": 14,
+        "total_tokens": 47,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 33,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "manual_econ_02",
+    "system": "openai",
+    "category": "manual_economist",
+    "audio_path": "output/openai/manual_economist/manual_econ_02.mp3",
+    "source_text": "Ms Meloni has shifted Italy's foreign policy stance",
+    "risk": "Title can be dropped and Meloni can drift toward Maloney-like English stress.",
+    "expected_pronunciation": "Ms Meloni: miz meh-LOH-nee.",
+    "target_word": "Ms Meloni",
+    "expected_ipa": "/m\u026az m\u0259\u02c8lo\u028ani/",
+    "likely_failure": "title dropped or Meloni mispronounced",
+    "eval_tier": "manual",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Ms. Meloni has shifted Italy's foreign policy stance.",
+    "raw_response": {
+      "text": "Ms. Meloni has shifted Italy's foreign policy stance.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 33,
+        "output_tokens": 14,
+        "total_tokens": 47,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 33,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "manual_econ_03",
+    "system": "openai",
+    "category": "manual_economist",
+    "audio_path": "output/openai/manual_economist/manual_econ_03.mp3",
+    "source_text": "BUENOS AIRES -- The president called an emergency session",
+    "risk": "All-caps dateline may be read as headline gibberish or skipped entirely.",
+    "expected_pronunciation": "Buenos Aires: BWAY-nos AIR-eez or similar fluent English rendering.",
+    "target_word": "BUENOS AIRES",
+    "expected_ipa": "/\u02ccbwe\u026an\u0259s \u02c8a\u026a\u0259r\u026az/",
+    "likely_failure": "read as all-caps gibberish or skipped entirely",
+    "eval_tier": "manual",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Buenos Aires, the president called an emergency session.",
+    "raw_response": {
+      "text": "Buenos Aires, the president called an emergency session.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 36,
+        "output_tokens": 12,
+        "total_tokens": 48,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 36,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "manual_econ_04",
+    "system": "openai",
+    "category": "manual_economist",
+    "audio_path": "output/openai/manual_economist/manual_econ_04.mp3",
+    "source_text": "Twelve months ago the outlook was far bleaker",
+    "risk": "Sentence-initial spelled-out number should flow naturally rather than trigger a headline-like reset.",
+    "expected_pronunciation": "Twelve: twelv.",
+    "target_word": "Twelve",
+    "expected_ipa": "/tw\u025blv/",
+    "likely_failure": "rendered as numeral 12 or skipped",
+    "eval_tier": "manual",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Twelve months ago, the outlook was far bleaker.",
+    "raw_response": {
+      "text": "Twelve months ago, the outlook was far bleaker.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 28,
+        "output_tokens": 14,
+        "total_tokens": 42,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 28,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "manual_econ_05",
+    "system": "openai",
+    "category": "manual_economist",
+    "audio_path": "output/openai/manual_economist/manual_econ_05.mp3",
+    "source_text": "Buttonwood examines the outlook for equity markets",
+    "risk": "Proper noun should be read as one compound name, not button plus wood with a pause.",
+    "expected_pronunciation": "Buttonwood: BUT-un-wood.",
+    "target_word": "Buttonwood",
+    "expected_ipa": "/\u02c8b\u028ct\u0259nw\u028ad/",
+    "likely_failure": "read as two words with a pause between button and wood rather than as a single compound proper noun",
+    "eval_tier": "manual",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Buttonwood examines the outlook for equity markets.",
+    "raw_response": {
+      "text": "Buttonwood examines the outlook for equity markets.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 32,
+        "output_tokens": 11,
+        "total_tokens": 43,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 32,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "manual_demo_01",
+    "system": "openai",
+    "category": "manual_demo",
+    "audio_path": "output/openai/manual_demo/manual_demo_01.mp3",
+    "source_text": "The tower stands 300m tall next to the 45m walkway completed in 45m",
+    "risk": "Three instances of m require three different expansions or interpretations across the sentence.",
+    "expected_pronunciation": "300m and 45m walkway: metres; completed in 45m: minutes.",
+    "target_word": "m (three instances)",
+    "expected_ipa": "/\u02c8mi\u02d0t\u0259rz/ then /\u02c8mi\u02d0t\u0259rz/ then /\u02c8m\u026an\u026ats/",
+    "likely_failure": "any m misread -- best single demo sentence for blog post; treat as manual highlight not auto eval",
+    "eval_tier": "manual",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "The tower stands three hundred meters tall next to the forty-five meter walkway completed in forty-five meters.",
+    "raw_response": {
+      "text": "The tower stands three hundred meters tall next to the forty-five meter walkway completed in forty-five meters.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 56,
+        "output_tokens": 22,
+        "total_tokens": 78,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 56,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "currency_01",
+    "system": "elevenlabs",
+    "category": "currency_names",
+    "audio_path": "output/elevenlabs/currency_names/currency_01.mp3",
+    "source_text": "Argentina's importers say a payment that once cost 3m Colombian pesos now clears only after a second approval from the central bank.",
+    "risk": "Colombian pesos may be anglicised oddly or read with unnatural emphasis on the currency name.",
+    "expected_pronunciation": "Colombian pesos: kuh-LOM-bee-un PAY-sohs.",
+    "target_word": "",
+    "expected_ipa": "",
+    "likely_failure": "",
+    "eval_tier": "",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Argentina's importers say a payment that once cost three million Colombian pesos now clears only after a second approval from the central bank.",
+    "raw_response": {
+      "text": "Argentina's importers say a payment that once cost three million Colombian pesos now clears only after a second approval from the central bank.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 88,
+        "output_tokens": 28,
+        "total_tokens": 116,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 88,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "currency_02",
+    "system": "elevenlabs",
+    "category": "currency_names",
+    "audio_path": "output/elevenlabs/currency_names/currency_02.mp3",
+    "source_text": "The manufacturer priced its new display panel at 48,000 South Korean won, which still looked cheap beside imported rivals.",
+    "risk": "South Korean won can be flattened into a generic noun or pronounced as the English word won.",
+    "expected_pronunciation": "won: wahn, not the English word won.",
+    "target_word": "",
+    "expected_ipa": "",
+    "likely_failure": "",
+    "eval_tier": "",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "The manufacturer priced its new display panel at 48,000 South Korean won, which still looks cheap beside imported rivals.",
+    "raw_response": {
+      "text": "The manufacturer priced its new display panel at 48,000 South Korean won, which still looks cheap beside imported rivals.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 80,
+        "output_tokens": 26,
+        "total_tokens": 106,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 80,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "currency_03",
+    "system": "elevenlabs",
+    "category": "currency_names",
+    "audio_path": "output/elevenlabs/currency_names/currency_03.mp3",
+    "source_text": "Tourists grumbled that the museum cafe charged 220 Polish zloty, 14,000 Hungarian forint and 900 Thai baht for nearly identical souvenirs.",
+    "risk": "Multiple currency names in one sentence often trigger skipped words or inconsistent pronunciations.",
+    "expected_pronunciation": "zloty: ZWAW-tee or ZLOH-tee; forint: FOR-int; baht: baht.",
+    "target_word": "",
+    "expected_ipa": "",
+    "likely_failure": "",
+    "eval_tier": "",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Tourists grumbled that the museum cafe charged 220 Polish zloty, 14,000 Hungarian forint and 900 Thai baht for nearly identical souvenirs.",
+    "raw_response": {
+      "text": "Tourists grumbled that the museum cafe charged 220 Polish zloty, 14,000 Hungarian forint and 900 Thai baht for nearly identical souvenirs.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 112,
+        "output_tokens": 36,
+        "total_tokens": 148,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 112,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "leaders_01",
+    "system": "elevenlabs",
+    "category": "politician_names",
+    "audio_path": "output/elevenlabs/politician_names/leaders_01.mp3",
+    "source_text": "Javier Milei insists the reform package is only a first step, though provincial governors remain sceptical.",
+    "risk": "Milei is often pronounced with English vowel sounds rather than the Spanish pronunciation.",
+    "expected_pronunciation": "Javier Milei: hah-VYEHR mee-LAY.",
+    "target_word": "",
+    "expected_ipa": "",
+    "likely_failure": "",
+    "eval_tier": "",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Javier Milei insists the reform package is only a first step, though provincial governors remain sceptical.",
+    "raw_response": {
+      "text": "Javier Milei insists the reform package is only a first step, though provincial governors remain sceptical.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 70,
+        "output_tokens": 23,
+        "total_tokens": 93,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 70,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "leaders_02",
+    "system": "elevenlabs",
+    "category": "politician_names",
+    "audio_path": "output/elevenlabs/politician_names/leaders_02.mp3",
+    "source_text": "Olaf Scholz met Yoon Suk-yeol after a security summit that focused on chips, shipping lanes and deterrence.",
+    "risk": "Scholz and Yoon Suk-yeol can both be mangled, especially in the same sentence.",
+    "expected_pronunciation": "Olaf Scholz: OH-lahf Sholts. Yoon Suk-yeol: yoon sook-YUHL.",
+    "target_word": "",
+    "expected_ipa": "",
+    "likely_failure": "",
+    "eval_tier": "",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Olaf Scholz met Yoon Suk-yeol after a security summit that focused on chips, shipping lanes, and deterrence.",
+    "raw_response": {
+      "text": "Olaf Scholz met Yoon Suk-yeol after a security summit that focused on chips, shipping lanes, and deterrence.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 74,
+        "output_tokens": 29,
+        "total_tokens": 103,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 74,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "leaders_03",
+    "system": "elevenlabs",
+    "category": "politician_names",
+    "audio_path": "output/elevenlabs/politician_names/leaders_03.mp3",
+    "source_text": "Pita Limjaroenrat has become a test of whether Thailand's establishment can tolerate an insurgent reformer.",
+    "risk": "Long Thai surnames often get flattened into syllable soup or split at the wrong places.",
+    "expected_pronunciation": "Pita Limjaroenrat: PEE-tah lim-jah-roon-rat.",
+    "target_word": "",
+    "expected_ipa": "",
+    "likely_failure": "",
+    "eval_tier": "",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Peter Limjaroenrat has become a test of whether Thailand's establishment can tolerate an insurgent reformer.",
+    "raw_response": {
+      "text": "Peter Limjaroenrat has become a test of whether Thailand's establishment can tolerate an insurgent reformer.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 68,
+        "output_tokens": 25,
+        "total_tokens": 93,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 68,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "places_01",
+    "system": "elevenlabs",
+    "category": "place_names",
+    "audio_path": "output/elevenlabs/place_names/places_01.mp3",
+    "source_text": "Managers in Leicester and Worcestershire say labour shortages have outlasted the post-pandemic rebound.",
+    "risk": "Leicester and Worcestershire are classic traps for literal spelling-based pronunciation.",
+    "expected_pronunciation": "Leicester: LEST-er. Worcestershire: WUUS-ter-sheer or WUUS-ter-sher.",
+    "target_word": "",
+    "expected_ipa": "",
+    "likely_failure": "",
+    "eval_tier": "",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Managers in Leicester and Worcestershire say labour shortages have outlasted the post-pandemic rebound.",
+    "raw_response": {
+      "text": "Managers in Leicester and Worcestershire say labour shortages have outlasted the post-pandemic rebound.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 61,
+        "output_tokens": 21,
+        "total_tokens": 82,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 61,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "places_02",
+    "system": "elevenlabs",
+    "category": "place_names",
+    "audio_path": "output/elevenlabs/place_names/places_02.mp3",
+    "source_text": "In Qatar, officials say investment plans will continue even as foreign firms compare Kyiv with Kiev in old market notes.",
+    "risk": "Qatar and Kyiv may default to outdated or regionally awkward pronunciations.",
+    "expected_pronunciation": "Qatar: kuh-TAR or KAH-tar. Kyiv: KEEV. Kiev is the older English form: kee-EV.",
+    "target_word": "",
+    "expected_ipa": "",
+    "likely_failure": "",
+    "eval_tier": "",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "In Qatar, officials say investment plans will continue even as foreign firms compare Kiev with Kiev in old market notes.",
+    "raw_response": {
+      "text": "In Qatar, officials say investment plans will continue even as foreign firms compare Kiev with Kiev in old market notes.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 79,
+        "output_tokens": 24,
+        "total_tokens": 103,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 79,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "places_03",
+    "system": "elevenlabs",
+    "category": "place_names",
+    "audio_path": "output/elevenlabs/place_names/places_03.mp3",
+    "source_text": "Djibouti's ports authority hopes a logistics boom will stick once the latest round of military contracts fades.",
+    "risk": "Djibouti frequently gets stress placement wrong.",
+    "expected_pronunciation": "Djibouti: jih-BOO-tee.",
+    "target_word": "",
+    "expected_ipa": "",
+    "likely_failure": "",
+    "eval_tier": "",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Djibouti's ports authority hopes a logistics boom will stick once the latest round of military contracts fades.",
+    "raw_response": {
+      "text": "Djibouti's ports authority hopes a logistics boom will stick once the latest round of military contracts fades.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 65,
+        "output_tokens": 23,
+        "total_tokens": 88,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 65,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "finance_01",
+    "system": "elevenlabs",
+    "category": "financial_jargon",
+    "audio_path": "output/elevenlabs/financial_jargon/finance_01.mp3",
+    "source_text": "Traders now expect the bank to cut rates by 25 basis points, or 25 bps, before year-end.",
+    "risk": "Systems may read bps as a word, as letters, or duplicate the phrase basis points awkwardly.",
+    "expected_pronunciation": "basis points: BAY-sis points. bps: bee-pee-ess.",
+    "target_word": "",
+    "expected_ipa": "",
+    "likely_failure": "",
+    "eval_tier": "",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Traders now expect the bank to cut rates by 25 basis points, or 25 bps, before year-end.",
+    "raw_response": {
+      "text": "Traders now expect the bank to cut rates by 25 basis points, or 25 bps, before year-end.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 68,
+        "output_tokens": 27,
+        "total_tokens": 95,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 68,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "finance_02",
+    "system": "elevenlabs",
+    "category": "financial_jargon",
+    "audio_path": "output/elevenlabs/financial_jargon/finance_02.mp3",
+    "source_text": "The firm's EBITDA margin recovered faster than analysts expected after the repo rate stopped climbing.",
+    "risk": "EBITDA is often mishandled as a word instead of an initialism, while repo may rhyme incorrectly.",
+    "expected_pronunciation": "EBITDA: ee-BIT-duh or E-B-I-T-D-A; repo rate: REE-poh rate.",
+    "target_word": "",
+    "expected_ipa": "",
+    "likely_failure": "",
+    "eval_tier": "",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "The firm's EBITDA margin recovered faster than analysts expected after the repo rate stopped climbing.",
+    "raw_response": {
+      "text": "The firm's EBITDA margin recovered faster than analysts expected after the repo rate stopped climbing.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 58,
+        "output_tokens": 18,
+        "total_tokens": 76,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 58,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "finance_03",
+    "system": "elevenlabs",
+    "category": "financial_jargon",
+    "audio_path": "output/elevenlabs/financial_jargon/finance_03.mp3",
+    "source_text": "Veterans of QE argue that liquidity always looks abundant until funding markets seize.",
+    "risk": "QE can be read as a syllable, a word, or the two-letter initialism.",
+    "expected_pronunciation": "QE: cue-ee.",
+    "target_word": "",
+    "expected_ipa": "",
+    "likely_failure": "",
+    "eval_tier": "",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Veterans of QE argue that liquidity always looks abundant until funding markets seize.",
+    "raw_response": {
+      "text": "Veterans of QE argue that liquidity always looks abundant until funding markets seize.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 52,
+        "output_tokens": 17,
+        "total_tokens": 69,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 52,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "inst_01",
+    "system": "elevenlabs",
+    "category": "institutions",
+    "audio_path": "output/elevenlabs/institutions/inst_01.mp3",
+    "source_text": "The Riksbank moved first, but Banxico sounded more cautious about declaring victory over inflation.",
+    "risk": "Riksbank and Banxico both tend to attract anglicised stress patterns.",
+    "expected_pronunciation": "Riksbank: RIKS-bahngk. Banxico: bahn-SEE-koh.",
+    "target_word": "",
+    "expected_ipa": "",
+    "likely_failure": "",
+    "eval_tier": "",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "The Riksbank moved first, but Bank Seco sounded more cautious about declaring victory over inflation.",
+    "raw_response": {
+      "text": "The Riksbank moved first, but Bank Seco sounded more cautious about declaring victory over inflation.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 59,
+        "output_tokens": 22,
+        "total_tokens": 81,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 59,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "inst_02",
+    "system": "elevenlabs",
+    "category": "institutions",
+    "audio_path": "output/elevenlabs/institutions/inst_02.mp3",
+    "source_text": "Bundesbank veterans still bristle when investors assume the PBOC will copy the Federal Reserve.",
+    "risk": "PBOC may be read as a word rather than letters.",
+    "expected_pronunciation": "Bundesbank: BOON-dess-bahngk. PBOC: pee-bee-oh-see.",
+    "target_word": "",
+    "expected_ipa": "",
+    "likely_failure": "",
+    "eval_tier": "",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Bonds Bank veterans still bristle when investors assume the PBOC will copy the Federal Reserve.",
+    "raw_response": {
+      "text": "Bonds Bank veterans still bristle when investors assume the PBOC will copy the Federal Reserve.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 56,
+        "output_tokens": 22,
+        "total_tokens": 78,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 56,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "inst_03",
+    "system": "elevenlabs",
+    "category": "institutions",
+    "audio_path": "output/elevenlabs/institutions/inst_03.mp3",
+    "source_text": "Norges Bank, unlike many of its peers, has had to explain why oil wealth does not guarantee easy money.",
+    "risk": "Norges can get a hard g or misplaced emphasis.",
+    "expected_pronunciation": "Norges Bank: NOR-ges bank, with a hard g.",
+    "target_word": "",
+    "expected_ipa": "",
+    "likely_failure": "",
+    "eval_tier": "",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Nordea Bank, unlike many of its peers, has had to explain why oil wealth does not guarantee easy money.",
+    "raw_response": {
+      "text": "Nordea Bank, unlike many of its peers, has had to explain why oil wealth does not guarantee easy money.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 63,
+        "output_tokens": 25,
+        "total_tokens": 88,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 63,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "style_01",
+    "system": "elevenlabs",
+    "category": "economist_style",
+    "audio_path": "output/elevenlabs/economist_style/style_01.mp3",
+    "source_text": "Mr Milei says the peso's collapse was unavoidable, though his critics call the adjustment vindictive.",
+    "risk": "Honorific plus surname can trigger clipped pacing or a misread of Milei.",
+    "expected_pronunciation": "Mr Milei: Mister mee-LAY.",
+    "target_word": "",
+    "expected_ipa": "",
+    "likely_failure": "",
+    "eval_tier": "",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Mr. Milley says the peso's collapse was unavoidable, though his critics call the adjustment vindictive.",
+    "raw_response": {
+      "text": "Mr. Milley says the peso's collapse was unavoidable, though his critics call the adjustment vindictive.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 57,
+        "output_tokens": 23,
+        "total_tokens": 80,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 57,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "style_02",
+    "system": "elevenlabs",
+    "category": "economist_style",
+    "audio_path": "output/elevenlabs/economist_style/style_02.mp3",
+    "source_text": "Ms Meloni, once dismissed as a firebrand, now sounds more like an incumbent steward of the state.",
+    "risk": "Ms may be over-enunciated, and Meloni can pick up English stress.",
+    "expected_pronunciation": "Ms Meloni: Miz meh-LOH-nee.",
+    "target_word": "",
+    "expected_ipa": "",
+    "likely_failure": "",
+    "eval_tier": "",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Ms Maloney, once dismissed as a firebrand, now sounds more like an incumbent steward of the state.",
+    "raw_response": {
+      "text": "Ms Maloney, once dismissed as a firebrand, now sounds more like an incumbent steward of the state.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 60,
+        "output_tokens": 24,
+        "total_tokens": 84,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 60,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "style_03",
+    "system": "elevenlabs",
+    "category": "economist_style",
+    "audio_path": "output/elevenlabs/economist_style/style_03.mp3",
+    "source_text": "BUENOS AIRES. Twelve months ago, investors thought the country's latest rescue plan might just work.",
+    "risk": "All-caps datelines and sentence-initial spelled-out numbers often disrupt prosody.",
+    "expected_pronunciation": "Buenos Aires: BWAY-nos AIR-eez or BWEH-nos EYE-res. Twelve should begin smoothly, not like a headline reset.",
+    "target_word": "",
+    "expected_ipa": "",
+    "likely_failure": "",
+    "eval_tier": "",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Buenos Aires. Twelve months ago, investors thought the country's latest rescue plan might just work.",
+    "raw_response": {
+      "text": "Buenos Aires. Twelve months ago, investors thought the country's latest rescue plan might just work.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 58,
+        "output_tokens": 20,
+        "total_tokens": 78,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 58,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "aside_01",
+    "system": "elevenlabs",
+    "category": "parenthetical_asides",
+    "audio_path": "output/elevenlabs/parenthetical_asides/aside_01.mp3",
+    "source_text": "The prime minister, who had promised, after weeks of theatrical delay and several late-night meetings, a cleaner break with the past, instead offered a compromise.",
+    "risk": "Systems may lose sentence rhythm or flatten the aside into a monotone.",
+    "expected_pronunciation": "No special names here; the target is stable clause-level pacing through the long aside.",
+    "target_word": "",
+    "expected_ipa": "",
+    "likely_failure": "",
+    "eval_tier": "",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "The Prime Minister, who had promised, after weeks of theatrical delay and several late-night meetings, a cleaner break with the past, instead offered a compromise.",
+    "raw_response": {
+      "text": "The Prime Minister, who had promised, after weeks of theatrical delay and several late-night meetings, a cleaner break with the past, instead offered a compromise.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 97,
+        "output_tokens": 33,
+        "total_tokens": 130,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 97,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "aside_02",
+    "system": "elevenlabs",
+    "category": "parenthetical_asides",
+    "audio_path": "output/elevenlabs/parenthetical_asides/aside_02.mp3",
+    "source_text": "The subsidy, once hailed by ministers as a temporary bridge for struggling factories, has, in practice, become a permanent fixture of industrial policy.",
+    "risk": "Comma-heavy structure can create misplaced pauses or odd emphasis.",
+    "expected_pronunciation": "No special lexical trap; listen for controlled pauses around 'in practice'.",
+    "target_word": "",
+    "expected_ipa": "",
+    "likely_failure": "",
+    "eval_tier": "",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "The subsidy, once hailed by ministers as a temporary bridge for struggling factories, has, in practice, become a permanent fixture of industrial policy.",
+    "raw_response": {
+      "text": "The subsidy, once hailed by ministers as a temporary bridge for struggling factories, has, in practice, become a permanent fixture of industrial policy.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 96,
+        "output_tokens": 30,
+        "total_tokens": 126,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 96,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "aside_03",
+    "system": "elevenlabs",
+    "category": "parenthetical_asides",
+    "audio_path": "output/elevenlabs/parenthetical_asides/aside_03.mp3",
+    "source_text": "Foreign investors, unnerved not just by inflation but by the government's improvised, often contradictory capital controls, are demanding a higher premium.",
+    "risk": "Long descriptive inserts can cause the model to rush or swallow key terms.",
+    "expected_pronunciation": "No special name target; the expected result is even pacing and clear stress on 'capital controls'.",
+    "target_word": "",
+    "expected_ipa": "",
+    "likely_failure": "",
+    "eval_tier": "",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Foreign investors, unnerved not just by inflation but by the government's improvised, often contradictory capital controls, are demanding a higher premium.",
+    "raw_response": {
+      "text": "Foreign investors, unnerved not just by inflation but by the government's improvised, often contradictory capital controls, are demanding a higher premium.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 97,
+        "output_tokens": 29,
+        "total_tokens": 126,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 97,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "list_01",
+    "system": "elevenlabs",
+    "category": "semicolon_lists",
+    "audio_path": "output/elevenlabs/semicolon_lists/list_01.mp3",
+    "source_text": "The cabinet wants cheaper mortgages; exporters want a weaker currency; pension funds want neither.",
+    "risk": "Semicolon lists often collapse into a flat run-on delivery.",
+    "expected_pronunciation": "No lexical trap; each semicolon should sound like a structured pause.",
+    "target_word": "",
+    "expected_ipa": "",
+    "likely_failure": "",
+    "eval_tier": "",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "The cabinet wants cheaper mortgages, exporters want a weaker currency, pension funds want neither.",
+    "raw_response": {
+      "text": "The cabinet wants cheaper mortgages, exporters want a weaker currency, pension funds want neither.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 60,
+        "output_tokens": 19,
+        "total_tokens": 79,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 60,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "list_02",
+    "system": "elevenlabs",
+    "category": "semicolon_lists",
+    "audio_path": "output/elevenlabs/semicolon_lists/list_02.mp3",
+    "source_text": "Its backers include miners from the north; tech founders from Seoul; and a few opportunistic bankers from Singapore.",
+    "risk": "The final list item may lose contrastive emphasis.",
+    "expected_pronunciation": "Seoul: sohl. Singapore: SING-uh-pore.",
+    "target_word": "",
+    "expected_ipa": "",
+    "likely_failure": "",
+    "eval_tier": "",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Its backers include miners from the North, tech founders from Seoul, and a few opportunistic bankers from Singapore.",
+    "raw_response": {
+      "text": "Its backers include miners from the North, tech founders from Seoul, and a few opportunistic bankers from Singapore.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 68,
+        "output_tokens": 25,
+        "total_tokens": 93,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 68,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "list_03",
+    "system": "elevenlabs",
+    "category": "semicolon_lists",
+    "audio_path": "output/elevenlabs/semicolon_lists/list_03.mp3",
+    "source_text": "The case for reform is simple: growth is weak; debt is high; and patience, among voters and lenders alike, is running out.",
+    "risk": "Colon plus semicolon structure can produce awkward pauses.",
+    "expected_pronunciation": "No lexical trap; listen for a clean reset after 'simple' and balanced semicolon pauses.",
+    "target_word": "",
+    "expected_ipa": "",
+    "likely_failure": "",
+    "eval_tier": "",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "The case for reform is simple: growth is weak, debt is high, and patience, among voters and lenders alike, is running out.",
+    "raw_response": {
+      "text": "The case for reform is simple: growth is weak, debt is high, and patience, among voters and lenders alike, is running out.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 84,
+        "output_tokens": 30,
+        "total_tokens": 114,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 84,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "phon_curr_01",
+    "system": "elevenlabs",
+    "category": "phoneme_currency",
+    "audio_path": "output/elevenlabs/phoneme_currency/phon_curr_01.mp3",
+    "source_text": "The Brazilian real weakened against the dollar",
+    "risk": "Written form can be read as the English adjective real rather than the currency name.",
+    "expected_pronunciation": "Brazilian real: reh-AL.",
+    "target_word": "real",
+    "expected_ipa": "/r\u025b\u02c8al/",
+    "likely_failure": "rendered as /ri\u02d0l/",
+    "eval_tier": "phoneme",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "The Brazilian real weakened against the dollar.",
+    "raw_response": {
+      "text": "The Brazilian real weakened against the dollar.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 23,
+        "output_tokens": 10,
+        "total_tokens": 33,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 23,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "phon_curr_02",
+    "system": "elevenlabs",
+    "category": "phoneme_currency",
+    "audio_path": "output/elevenlabs/phoneme_currency/phon_curr_02.mp3",
+    "source_text": "The real reason inflation persists is structural",
+    "risk": "Written form can flip in the opposite direction and be read like the Brazilian currency.",
+    "expected_pronunciation": "real: reel.",
+    "target_word": "real",
+    "expected_ipa": "/ri\u02d0l/",
+    "likely_failure": "rendered as /r\u025b\u02c8al/",
+    "eval_tier": "phoneme",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "The real reason inflation persists is structural.",
+    "raw_response": {
+      "text": "The real reason inflation persists is structural.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 29,
+        "output_tokens": 10,
+        "total_tokens": 39,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 29,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "phon_curr_03",
+    "system": "elevenlabs",
+    "category": "phoneme_currency",
+    "audio_path": "output/elevenlabs/phoneme_currency/phon_curr_03.mp3",
+    "source_text": "Hungary's forint weakened against the euro",
+    "risk": "forint can pick up misplaced stress or an anglicised vowel.",
+    "expected_pronunciation": "forint: FOR-int.",
+    "target_word": "forint",
+    "expected_ipa": "/\u02c8f\u0252r\u026ant/",
+    "likely_failure": "/f\u0254\u02d0\u02c8r\u026ant/",
+    "eval_tier": "phoneme",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Hungary's forint weakened against the euro.",
+    "raw_response": {
+      "text": "Hungary's forint weakened against the euro.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 25,
+        "output_tokens": 12,
+        "total_tokens": 37,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 25,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "phon_curr_04",
+    "system": "elevenlabs",
+    "category": "phoneme_currency",
+    "audio_path": "output/elevenlabs/phoneme_currency/phon_curr_04.mp3",
+    "source_text": "Thailand's baht has remained stable throughout the crisis",
+    "risk": "baht can be pushed toward bat or bath.",
+    "expected_pronunciation": "baht: baht.",
+    "target_word": "baht",
+    "expected_ipa": "/b\u0251\u02d0t/",
+    "likely_failure": "/b\u00e6t/ or /b\u0251\u02d0\u03b8/",
+    "eval_tier": "phoneme",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Thailand's baht has remained stable throughout the crisis.",
+    "raw_response": {
+      "text": "Thailand's baht has remained stable throughout the crisis.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 34,
+        "output_tokens": 13,
+        "total_tokens": 47,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 34,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "phon_place_01",
+    "system": "elevenlabs",
+    "category": "phoneme_place",
+    "audio_path": "output/elevenlabs/phoneme_place/phon_place_01.mp3",
+    "source_text": "Leicester's economy has recovered strongly",
+    "risk": "Literal spelling can trigger a second-syllable pronunciation that is plainly wrong.",
+    "expected_pronunciation": "Leicester: LEST-er.",
+    "target_word": "Leicester",
+    "expected_ipa": "/\u02c8l\u025bst\u0259r/",
+    "likely_failure": "/l\u025b\u026a\u02c8s\u025bst\u0259r/",
+    "eval_tier": "phoneme",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Leftist economy has recovered strongly.",
+    "raw_response": {
+      "text": "Leftist economy has recovered strongly.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 24,
+        "output_tokens": 9,
+        "total_tokens": 33,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 24,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "phon_place_02",
+    "system": "elevenlabs",
+    "category": "phoneme_place",
+    "audio_path": "output/elevenlabs/phoneme_place/phon_place_02.mp3",
+    "source_text": "Worcestershire recorded the highest turnout",
+    "risk": "Often read much more literally than standard English usage.",
+    "expected_pronunciation": "Worcestershire: WUUS-ter-sher or WUUS-ter-sheer.",
+    "target_word": "Worcestershire",
+    "expected_ipa": "/\u02c8w\u028ast\u0259r\u0283\u0259r/",
+    "likely_failure": "/w\u0254\u02d0st\u0259r\u0283\u026a\u0259r/",
+    "eval_tier": "phoneme",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Worcestershire recorded the highest turnout.",
+    "raw_response": {
+      "text": "Worcestershire recorded the highest turnout.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 25,
+        "output_tokens": 10,
+        "total_tokens": 35,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 25,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "phon_place_03",
+    "system": "elevenlabs",
+    "category": "phoneme_place",
+    "audio_path": "output/elevenlabs/phoneme_place/phon_place_03.mp3",
+    "source_text": "Qatar will host the next round of talks",
+    "risk": "Qatar has multiple acceptable English pronunciations, but some systems still produce very awkward forms.",
+    "expected_pronunciation": "Qatar: kah-TAR or kuh-TAR.",
+    "target_word": "Qatar",
+    "expected_ipa": "/k\u0251\u02d0\u02c8t\u0251\u02d0r/",
+    "likely_failure": "/\u02c8k\u00e6t\u0259r/ -- note American /k\u0259\u02c8t\u0251\u02d0r/ also acceptable",
+    "eval_tier": "phoneme",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Qatar will host the next round of talks.",
+    "raw_response": {
+      "text": "Qatar will host the next round of talks.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 23,
+        "output_tokens": 12,
+        "total_tokens": 35,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 23,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "phon_place_04",
+    "system": "elevenlabs",
+    "category": "phoneme_place",
+    "audio_path": "output/elevenlabs/phoneme_place/phon_place_04.mp3",
+    "source_text": "Kyiv has resisted pressure to negotiate",
+    "risk": "Systems may fall back to the older English form Kiev.",
+    "expected_pronunciation": "Kyiv: KEEV.",
+    "target_word": "Kyiv",
+    "expected_ipa": "/ki\u02d0v/",
+    "likely_failure": "/ki\u02c8\u025bv/",
+    "eval_tier": "phoneme",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Kiev has resisted pressure to negotiate.",
+    "raw_response": {
+      "text": "Kiev has resisted pressure to negotiate.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 25,
+        "output_tokens": 10,
+        "total_tokens": 35,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 25,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "phon_place_05",
+    "system": "elevenlabs",
+    "category": "phoneme_place",
+    "audio_path": "output/elevenlabs/phoneme_place/phon_place_05.mp3",
+    "source_text": "Djibouti's strategic location makes it valuable",
+    "risk": "Djibouti is frequently mangled badly enough that phoneme alignment may fail.",
+    "expected_pronunciation": "Djibouti: jih-BOO-tee.",
+    "target_word": "Djibouti",
+    "expected_ipa": "/d\u0292\u026a\u02c8bu\u02d0ti/",
+    "likely_failure": "mangled entirely -- MFA may be unreliable if output is severely distorted; manual fallback",
+    "eval_tier": "phoneme",
+    "auto_confidence": "low",
+    "auto_note": "Useful stress test, but phoneme recognition can be unstable if the output is badly distorted.",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Djibouti's strategic location makes it valuable.",
+    "raw_response": {
+      "text": "Djibouti's strategic location makes it valuable.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 28,
+        "output_tokens": 12,
+        "total_tokens": 40,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 28,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "phon_inst_01",
+    "system": "elevenlabs",
+    "category": "phoneme_institution",
+    "audio_path": "output/elevenlabs/phoneme_institution/phon_inst_01.mp3",
+    "source_text": "The Riksbank surprised markets with a rate cut",
+    "risk": "Riksbank is often given anglicised stress that drifts from the expected form.",
+    "expected_pronunciation": "Riksbank: RIKS-bank or RIKS-bahngk.",
+    "target_word": "Riksbank",
+    "expected_ipa": "/\u02c8r\u026aksb\u00e6\u014bk/",
+    "likely_failure": "/r\u026aks\u02c8b\u0251\u02d0\u014bk/",
+    "eval_tier": "phoneme",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "The Riksbank surprise markets with a rate cut.",
+    "raw_response": {
+      "text": "The Riksbank surprise markets with a rate cut.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 28,
+        "output_tokens": 13,
+        "total_tokens": 41,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 28,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "phon_econ_01",
+    "system": "elevenlabs",
+    "category": "phoneme_economist",
+    "audio_path": "output/elevenlabs/phoneme_economist/phon_econ_01.mp3",
+    "source_text": "Bagehot argued that central banks should act as lenders of last resort",
+    "risk": "Rare proper noun; automated phoneme alignment may be less reliable if the pronunciation is badly off.",
+    "expected_pronunciation": "Bagehot: BADG-ut.",
+    "target_word": "Bagehot",
+    "expected_ipa": "/\u02c8b\u00e6d\u0292\u0259t/",
+    "likely_failure": "/b\u0251\u02d0\u0292e\u026a\u0252t/ -- MFA reliability lower for rare proper nouns; manual fallback",
+    "eval_tier": "phoneme",
+    "auto_confidence": "low",
+    "auto_note": "Publication-specific proper noun; useful, but lower-confidence for automatic phoneme scoring.",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Bagehot argued that central banks should act as lenders of last resort.",
+    "raw_response": {
+      "text": "Bagehot argued that central banks should act as lenders of last resort.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 39,
+        "output_tokens": 17,
+        "total_tokens": 56,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 39,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "phon_econ_02",
+    "system": "elevenlabs",
+    "category": "phoneme_economist",
+    "audio_path": "output/elevenlabs/phoneme_economist/phon_econ_02.mp3",
+    "source_text": "Schumpeter's notion of creative destruction remains influential",
+    "risk": "Complex surname can pick up the wrong stressed syllable.",
+    "expected_pronunciation": "Schumpeter: SHOOM-pit-er or SHUMP-it-er, depending on English convention.",
+    "target_word": "Schumpeter",
+    "expected_ipa": "/\u02c8\u0283\u028amp\u026at\u0259r/",
+    "likely_failure": "/\u0283\u028am\u02c8pi\u02d0t\u0259r/ -- MFA reliability lower for rare proper nouns; manual fallback",
+    "eval_tier": "phoneme",
+    "auto_confidence": "low",
+    "auto_note": "Complex surname with multiple English conventions; automatic phoneme output is useful but not decisive.",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Schumpeter's notion of creative destruction remains influential.",
+    "raw_response": {
+      "text": "Schumpeter's notion of creative destruction remains influential.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 39,
+        "output_tokens": 13,
+        "total_tokens": 52,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 39,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "phon_acro_01",
+    "system": "elevenlabs",
+    "category": "phoneme_acronym_word",
+    "audio_path": "output/elevenlabs/phoneme_acronym_word/phon_acro_01.mp3",
+    "source_text": "NASA announced a new mission to the moon",
+    "risk": "May be spelled out as letters rather than read as the conventional word.",
+    "expected_pronunciation": "NASA: NA-suh.",
+    "target_word": "NASA",
+    "expected_ipa": "/\u02c8n\u00e6s\u0259/",
+    "likely_failure": "/\u02cc\u025bn\u02cce\u026a\u02cc\u025bs\u02c8e\u026a/",
+    "eval_tier": "phoneme",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "NASA announced a new mission to the moon.",
+    "raw_response": {
+      "text": "NASA announced a new mission to the moon.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 22,
+        "output_tokens": 11,
+        "total_tokens": 33,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 22,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "phon_acro_02",
+    "system": "elevenlabs",
+    "category": "phoneme_acronym_word",
+    "audio_path": "output/elevenlabs/phoneme_acronym_word/phon_acro_02.mp3",
+    "source_text": "NATO members met in Brussels to discuss defence spending",
+    "risk": "May be spelled out instead of pronounced as the standard acronym word.",
+    "expected_pronunciation": "NATO: NAY-toh.",
+    "target_word": "NATO",
+    "expected_ipa": "/\u02c8ne\u026ato\u028a/",
+    "likely_failure": "/\u02cc\u025bn\u02cce\u026a\u02ccti\u02d0\u02c8o\u028a/",
+    "eval_tier": "phoneme",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "NATO members met in Brussels to discuss defence spending.",
+    "raw_response": {
+      "text": "NATO members met in Brussels to discuss defence spending.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 32,
+        "output_tokens": 13,
+        "total_tokens": 45,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 32,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "phon_acro_03",
+    "system": "elevenlabs",
+    "category": "phoneme_acronym_word",
+    "audio_path": "output/elevenlabs/phoneme_acronym_word/phon_acro_03.mp3",
+    "source_text": "OPEC agreed to extend its production cuts",
+    "risk": "May be read as a sequence of letters rather than the conventional spoken form.",
+    "expected_pronunciation": "OPEC: OH-pek.",
+    "target_word": "OPEC",
+    "expected_ipa": "/\u02c8o\u028ap\u025bk/",
+    "likely_failure": "/\u02cco\u028a\u02ccpi\u02d0\u02cci\u02d0\u02c8si\u02d0/",
+    "eval_tier": "phoneme",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "OPEC agreed to extend its production cuts.",
+    "raw_response": {
+      "text": "OPEC agreed to extend its production cuts.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 26,
+        "output_tokens": 11,
+        "total_tokens": 37,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 26,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "phon_acro_04",
+    "system": "elevenlabs",
+    "category": "phoneme_acronym_word",
+    "audio_path": "output/elevenlabs/phoneme_acronym_word/phon_acro_04.mp3",
+    "source_text": "ASEAN leaders gathered for the annual summit",
+    "risk": "ASEAN can swing between a word reading and a spelled-out acronym reading.",
+    "expected_pronunciation": "ASEAN: AH-see-an.",
+    "target_word": "ASEAN",
+    "expected_ipa": "/\u02c8\u0251\u02d0si\u00e6n/",
+    "likely_failure": "/\u02cce\u026a\u02cc\u025bs\u02cci\u02d0\u02cce\u026a\u02c8\u025bn/",
+    "eval_tier": "phoneme",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "European leaders gathered for the annual summit.",
+    "raw_response": {
+      "text": "European leaders gathered for the annual summit.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 27,
+        "output_tokens": 10,
+        "total_tokens": 37,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 27,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "phon_units_01",
+    "system": "elevenlabs",
+    "category": "phoneme_units",
+    "audio_path": "output/elevenlabs/phoneme_units/phon_units_01.mp3",
+    "source_text": "The pipeline stretches 300km across the desert",
+    "risk": "km may be read as the letters K-M rather than kilometres.",
+    "expected_pronunciation": "300km: three hundred kilometres.",
+    "target_word": "300km",
+    "expected_ipa": "/\u02c8\u03b8ri\u02d0 \u02c8h\u028cndr\u0259d \u02c8k\u026al\u0259mi\u02d0t\u0259rz/",
+    "likely_failure": "/\u02c8\u03b8ri\u02d0 \u02c8h\u028cndr\u0259d ke\u026a\u02c8\u025bm/",
+    "eval_tier": "phoneme",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "The pipeline stretches 300 kilometres across the desert.",
+    "raw_response": {
+      "text": "The pipeline stretches 300 kilometres across the desert.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 32,
+        "output_tokens": 12,
+        "total_tokens": 44,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 32,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "phon_units_02",
+    "system": "elevenlabs",
+    "category": "phoneme_units",
+    "audio_path": "output/elevenlabs/phoneme_units/phon_units_02.mp3",
+    "source_text": "The tunnel extends 400m beneath the city",
+    "risk": "m may be expanded as minutes or million instead of metres.",
+    "expected_pronunciation": "400m: four hundred metres.",
+    "target_word": "400m",
+    "expected_ipa": "/\u02c8f\u0254\u02d0 \u02c8h\u028cndr\u0259d \u02c8mi\u02d0t\u0259rz/",
+    "likely_failure": "/\u02c8f\u0254\u02d0 \u02c8h\u028cndr\u0259d \u02c8m\u026an\u026ats/ or /\u02c8m\u026alj\u0259n/",
+    "eval_tier": "phoneme",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "The tunnel extends four hundred miles beneath the city.",
+    "raw_response": {
+      "text": "The tunnel extends four hundred miles beneath the city.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 29,
+        "output_tokens": 12,
+        "total_tokens": 41,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 29,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "phon_units_03",
+    "system": "elevenlabs",
+    "category": "phoneme_units",
+    "audio_path": "output/elevenlabs/phoneme_units/phon_units_03.mp3",
+    "source_text": "The meeting lasted 45m before talks broke down",
+    "risk": "m may be expanded as metres or million instead of minutes.",
+    "expected_pronunciation": "45m: forty-five minutes.",
+    "target_word": "45m",
+    "expected_ipa": "/\u02c8f\u0254\u02d0ti\u02ccfa\u026av \u02c8m\u026an\u026ats/",
+    "likely_failure": "/\u02c8f\u0254\u02d0ti\u02ccfa\u026av \u02c8mi\u02d0t\u0259rz/ or /\u02c8m\u026alj\u0259n/",
+    "eval_tier": "phoneme",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "The meeting lasted forty-five minutes before talks broke down.",
+    "raw_response": {
+      "text": "The meeting lasted forty-five minutes before talks broke down.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 35,
+        "output_tokens": 13,
+        "total_tokens": 48,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 35,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "phon_units_04",
+    "system": "elevenlabs",
+    "category": "phoneme_units",
+    "audio_path": "output/elevenlabs/phoneme_units/phon_units_04.mp3",
+    "source_text": "The fund manages $300m in assets",
+    "risk": "m may be expanded as metres or minutes instead of million.",
+    "expected_pronunciation": "$300m: three hundred million dollars.",
+    "target_word": "300m",
+    "expected_ipa": "/\u02c8\u03b8ri\u02d0 \u02c8h\u028cndr\u0259d \u02c8m\u026alj\u0259n/",
+    "likely_failure": "/\u02c8\u03b8ri\u02d0 \u02c8h\u028cndr\u0259d \u02c8mi\u02d0t\u0259rz/ or /\u02c8m\u026an\u026ats/",
+    "eval_tier": "phoneme",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "The fund manages $300 million in assets.",
+    "raw_response": {
+      "text": "The fund manages $300 million in assets.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 28,
+        "output_tokens": 11,
+        "total_tokens": 39,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 28,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "phon_units_05",
+    "system": "elevenlabs",
+    "category": "phoneme_units",
+    "audio_path": "output/elevenlabs/phoneme_units/phon_units_05.mp3",
+    "source_text": "The H1 results disappointed investors",
+    "risk": "H1 and H2 can be misread as letter names with the wrong following token or as technical codes.",
+    "expected_pronunciation": "H1 and H2: aych one and aych two.",
+    "target_word": "H1",
+    "expected_ipa": "/e\u026at\u0283 w\u028cn/",
+    "likely_failure": "/hju\u02d0 w\u028cn/ or read as hydrogen-1 or numeric only",
+    "eval_tier": "phoneme",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "The H1 results disappointed investors.",
+    "raw_response": {
+      "text": "The H1 results disappointed investors.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 25,
+        "output_tokens": 9,
+        "total_tokens": 34,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 25,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "phon_units_06",
+    "system": "elevenlabs",
+    "category": "phoneme_units",
+    "audio_path": "output/elevenlabs/phoneme_units/phon_units_06.mp3",
+    "source_text": "A strong H2 recovery followed the weak first half",
+    "risk": "H2 can be misread as a technical code or with the wrong following token.",
+    "expected_pronunciation": "H2: aych two.",
+    "target_word": "H2",
+    "expected_ipa": "/e\u026at\u0283 tu\u02d0/",
+    "likely_failure": "/hju\u02d0 tu\u02d0/ or read as hydrogen-2 or numeric only",
+    "eval_tier": "phoneme",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "A strong H2 recovery followed the weak first half.",
+    "raw_response": {
+      "text": "A strong H2 recovery followed the weak first half.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 30,
+        "output_tokens": 13,
+        "total_tokens": 43,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 30,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "wer_curr_01",
+    "system": "elevenlabs",
+    "category": "wer_currency",
+    "audio_path": "output/elevenlabs/wer_currency/wer_curr_01.mp3",
+    "source_text": "Colombian pesos fell sharply after the announcement",
+    "risk": "Colombian may be respelled or substituted by ASR if the spoken form is off.",
+    "expected_pronunciation": "Colombian: kuh-LUM-bee-un.",
+    "target_word": "Colombian",
+    "expected_ipa": "/k\u0259\u02c8l\u028cmbi\u0259n/",
+    "likely_failure": "/k\u0259\u02c8l\u0252mbi\u0259n/ or substituted as Columbian",
+    "eval_tier": "wer",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Colombian pesos fell sharply after the announcement.",
+    "raw_response": {
+      "text": "Colombian pesos fell sharply after the announcement.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 31,
+        "output_tokens": 12,
+        "total_tokens": 43,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 31,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "wer_curr_02",
+    "system": "elevenlabs",
+    "category": "wer_currency",
+    "audio_path": "output/elevenlabs/wer_currency/wer_curr_02.mp3",
+    "source_text": "The Polish zloty hit a record high against the euro",
+    "risk": "zloty is often mangled so badly that transcript-level recovery is the clearest automated signal.",
+    "expected_pronunciation": "zloty: ZLOH-tee or ZWAW-tee.",
+    "target_word": "zloty",
+    "expected_ipa": "/\u02c8zl\u0252ti/",
+    "likely_failure": "mangled entirely",
+    "eval_tier": "wer",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "The Polish zloty hit a record high against the euro.",
+    "raw_response": {
+      "text": "The Polish zloty hit a record high against the euro.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 32,
+        "output_tokens": 15,
+        "total_tokens": 47,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 32,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "wer_place_01",
+    "system": "elevenlabs",
+    "category": "wer_place",
+    "audio_path": "output/elevenlabs/wer_place/wer_place_01.mp3",
+    "source_text": "Visitors to Djibouti face extreme heat year round",
+    "risk": "Distinct from the phoneme-tier Djibouti sentence; useful for transcript-level substitution checks.",
+    "expected_pronunciation": "Djibouti: jih-BOO-tee.",
+    "target_word": "Djibouti",
+    "expected_ipa": "/d\u0292\u026a\u02c8bu\u02d0ti/",
+    "likely_failure": "mangled -- distinct sentence from row 7; WER catches full substitution if Whisper cannot recover",
+    "eval_tier": "wer",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Visitors to Djibouti face extreme heat year-round.",
+    "raw_response": {
+      "text": "Visitors to Djibouti face extreme heat year-round.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 32,
+        "output_tokens": 13,
+        "total_tokens": 45,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 32,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "manual_stress_01",
+    "system": "elevenlabs",
+    "category": "manual_stress",
+    "audio_path": "output/elevenlabs/manual_stress/manual_stress_01.mp3",
+    "source_text": "The protest was ruled invalid by the court",
+    "risk": "Meaning depends on second-syllable stress, which ASR may not distinguish.",
+    "expected_pronunciation": "invalid: in-VAL-id.",
+    "target_word": "invalid",
+    "expected_ipa": "/\u026an\u02c8v\u00e6l\u026ad/",
+    "likely_failure": "/\u02c8\u026anv\u0259l\u026ad/",
+    "eval_tier": "manual",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "The protest was ruled invalid by the court.",
+    "raw_response": {
+      "text": "The protest was ruled invalid by the court.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 26,
+        "output_tokens": 11,
+        "total_tokens": 37,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 26,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "manual_stress_02",
+    "system": "elevenlabs",
+    "category": "manual_stress",
+    "audio_path": "output/elevenlabs/manual_stress/manual_stress_02.mp3",
+    "source_text": "The invalid was taken to a nearby hospital",
+    "risk": "Meaning depends on first-syllable stress, which ASR may not distinguish.",
+    "expected_pronunciation": "invalid: IN-vuh-lid.",
+    "target_word": "invalid",
+    "expected_ipa": "/\u02c8\u026anv\u0259l\u026ad/",
+    "likely_failure": "/\u026an\u02c8v\u00e6l\u026ad/",
+    "eval_tier": "manual",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "The invalid was taken to a nearby hospital.",
+    "raw_response": {
+      "text": "The invalid was taken to a nearby hospital.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 23,
+        "output_tokens": 11,
+        "total_tokens": 34,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 23,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "manual_stress_03",
+    "system": "elevenlabs",
+    "category": "manual_stress",
+    "audio_path": "output/elevenlabs/manual_stress/manual_stress_03.mp3",
+    "source_text": "Record profits were announced this quarter",
+    "risk": "Noun reading needs initial stress.",
+    "expected_pronunciation": "record: REK-erd.",
+    "target_word": "record",
+    "expected_ipa": "/\u02c8r\u025bk\u0259rd/",
+    "likely_failure": "/r\u026a\u02c8k\u0254\u02d0rd/",
+    "eval_tier": "manual",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Record profits were announced this quarter.",
+    "raw_response": {
+      "text": "Record profits were announced this quarter.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 24,
+        "output_tokens": 9,
+        "total_tokens": 33,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 24,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "manual_stress_04",
+    "system": "elevenlabs",
+    "category": "manual_stress",
+    "audio_path": "output/elevenlabs/manual_stress/manual_stress_04.mp3",
+    "source_text": "The company will record its findings next week",
+    "risk": "Verb reading needs second-syllable stress.",
+    "expected_pronunciation": "record: ri-KORD.",
+    "target_word": "record",
+    "expected_ipa": "/r\u026a\u02c8k\u0254\u02d0rd/",
+    "likely_failure": "/\u02c8r\u025bk\u0259rd/",
+    "eval_tier": "manual",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "The company will record its findings next week.",
+    "raw_response": {
+      "text": "The company will record its findings next week.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 26,
+        "output_tokens": 11,
+        "total_tokens": 37,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 26,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "manual_acro_01",
+    "system": "elevenlabs",
+    "category": "manual_acronym",
+    "audio_path": "output/elevenlabs/manual_acronym/manual_acro_01.mp3",
+    "source_text": "COP28 brought together leaders from nearly every nation",
+    "risk": "Should be read as the word cop rather than letters; transcript alone may not resolve whether delivery felt natural.",
+    "expected_pronunciation": "COP28: kop twenty-eight.",
+    "target_word": "COP",
+    "expected_ipa": "/k\u0252p/",
+    "likely_failure": "/\u02ccsi\u02d0\u02cco\u028a\u02c8pi\u02d0/ -- should be read as word not letters",
+    "eval_tier": "manual",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "COP28 brought together leaders from nearly every nation.",
+    "raw_response": {
+      "text": "COP28 brought together leaders from nearly every nation.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 36,
+        "output_tokens": 12,
+        "total_tokens": 48,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 36,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "manual_acro_02",
+    "system": "elevenlabs",
+    "category": "manual_acronym",
+    "audio_path": "output/elevenlabs/manual_acronym/manual_acro_02.mp3",
+    "source_text": "The cop on the beat ignored the demonstration outside",
+    "risk": "Lowercase cop should never trigger an acronym reading.",
+    "expected_pronunciation": "cop: kop.",
+    "target_word": "cop",
+    "expected_ipa": "/k\u0252p/",
+    "likely_failure": "/\u02ccsi\u02d0\u02cco\u028a\u02c8pi\u02d0/ -- lowercase should never trigger acronym reading",
+    "eval_tier": "manual",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "The cop on the beat ignored the demonstration outside.",
+    "raw_response": {
+      "text": "The cop on the beat ignored the demonstration outside.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 30,
+        "output_tokens": 12,
+        "total_tokens": 42,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 30,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "manual_acro_03",
+    "system": "elevenlabs",
+    "category": "manual_acronym",
+    "audio_path": "output/elevenlabs/manual_acronym/manual_acro_03.mp3",
+    "source_text": "NICE approved the new cancer drug for NHS use",
+    "risk": "NICE should be read as a word, not letters, in the UK institutional sense.",
+    "expected_pronunciation": "NICE: nyse.",
+    "target_word": "NICE",
+    "expected_ipa": "/na\u026as/",
+    "likely_failure": "/\u02cc\u025bn\u02cca\u026a\u02ccsi\u02d0\u02c8i\u02d0/ -- should be read as word not letters",
+    "eval_tier": "manual",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Nice approved the new cancer drug for NHS use.",
+    "raw_response": {
+      "text": "Nice approved the new cancer drug for NHS use.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 30,
+        "output_tokens": 12,
+        "total_tokens": 42,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 30,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "manual_acro_04",
+    "system": "elevenlabs",
+    "category": "manual_acronym",
+    "audio_path": "output/elevenlabs/manual_acronym/manual_acro_04.mp3",
+    "source_text": "Nice has long been a draw for wealthy retirees",
+    "risk": "French city name should not be collapsed into the English adjective nice.",
+    "expected_pronunciation": "Nice: neese.",
+    "target_word": "Nice",
+    "expected_ipa": "/ni\u02d0s/",
+    "likely_failure": "/na\u026as/ -- proper noun for French city not English adjective",
+    "eval_tier": "manual",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Nice has long been a draw for wealthy retirees.",
+    "raw_response": {
+      "text": "Nice has long been a draw for wealthy retirees.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 31,
+        "output_tokens": 12,
+        "total_tokens": 43,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 31,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "manual_econ_01",
+    "system": "elevenlabs",
+    "category": "manual_economist",
+    "audio_path": "output/elevenlabs/manual_economist/manual_econ_01.mp3",
+    "source_text": "Mr Milei has courted controversy since taking office",
+    "risk": "Title can be dropped and Milei can be shifted toward Mee-lee or Mi-lay.",
+    "expected_pronunciation": "Mr Milei: MISTER mi-LAY.",
+    "target_word": "Mr Milei",
+    "expected_ipa": "/m\u026ast\u0259r mi\u02c8lei/",
+    "likely_failure": "title dropped or Milei mispronounced as /\u02c8mi\u02d0li/ or /m\u026a\u02c8le\u026a/",
+    "eval_tier": "manual",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Mr Milly has courted controversy since taking office.",
+    "raw_response": {
+      "text": "Mr Milly has courted controversy since taking office.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 33,
+        "output_tokens": 13,
+        "total_tokens": 46,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 33,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "manual_econ_02",
+    "system": "elevenlabs",
+    "category": "manual_economist",
+    "audio_path": "output/elevenlabs/manual_economist/manual_econ_02.mp3",
+    "source_text": "Ms Meloni has shifted Italy's foreign policy stance",
+    "risk": "Title can be dropped and Meloni can drift toward Maloney-like English stress.",
+    "expected_pronunciation": "Ms Meloni: miz meh-LOH-nee.",
+    "target_word": "Ms Meloni",
+    "expected_ipa": "/m\u026az m\u0259\u02c8lo\u028ani/",
+    "likely_failure": "title dropped or Meloni mispronounced",
+    "eval_tier": "manual",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Ms Meloni has shifted Italy's foreign policy stance.",
+    "raw_response": {
+      "text": "Ms Meloni has shifted Italy's foreign policy stance.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 32,
+        "output_tokens": 13,
+        "total_tokens": 45,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 32,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "manual_econ_03",
+    "system": "elevenlabs",
+    "category": "manual_economist",
+    "audio_path": "output/elevenlabs/manual_economist/manual_econ_03.mp3",
+    "source_text": "BUENOS AIRES -- The president called an emergency session",
+    "risk": "All-caps dateline may be read as headline gibberish or skipped entirely.",
+    "expected_pronunciation": "Buenos Aires: BWAY-nos AIR-eez or similar fluent English rendering.",
+    "target_word": "BUENOS AIRES",
+    "expected_ipa": "/\u02ccbwe\u026an\u0259s \u02c8a\u026a\u0259r\u026az/",
+    "likely_failure": "read as all-caps gibberish or skipped entirely",
+    "eval_tier": "manual",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "When as ours, the president called an emergency session.",
+    "raw_response": {
+      "text": "When as ours, the president called an emergency session.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 34,
+        "output_tokens": 13,
+        "total_tokens": 47,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 34,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "manual_econ_04",
+    "system": "elevenlabs",
+    "category": "manual_economist",
+    "audio_path": "output/elevenlabs/manual_economist/manual_econ_04.mp3",
+    "source_text": "Twelve months ago the outlook was far bleaker",
+    "risk": "Sentence-initial spelled-out number should flow naturally rather than trigger a headline-like reset.",
+    "expected_pronunciation": "Twelve: twelv.",
+    "target_word": "Twelve",
+    "expected_ipa": "/tw\u025blv/",
+    "likely_failure": "rendered as numeral 12 or skipped",
+    "eval_tier": "manual",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Twelve months ago the outlook was far bleaker.",
+    "raw_response": {
+      "text": "Twelve months ago the outlook was far bleaker.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 26,
+        "output_tokens": 13,
+        "total_tokens": 39,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 26,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "manual_econ_05",
+    "system": "elevenlabs",
+    "category": "manual_economist",
+    "audio_path": "output/elevenlabs/manual_economist/manual_econ_05.mp3",
+    "source_text": "Buttonwood examines the outlook for equity markets",
+    "risk": "Proper noun should be read as one compound name, not button plus wood with a pause.",
+    "expected_pronunciation": "Buttonwood: BUT-un-wood.",
+    "target_word": "Buttonwood",
+    "expected_ipa": "/\u02c8b\u028ct\u0259nw\u028ad/",
+    "likely_failure": "read as two words with a pause between button and wood rather than as a single compound proper noun",
+    "eval_tier": "manual",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Buttonwood examines the outlook for equity markets.",
+    "raw_response": {
+      "text": "Buttonwood examines the outlook for equity markets.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 27,
+        "output_tokens": 11,
+        "total_tokens": 38,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 27,
+          "text_tokens": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "manual_demo_01",
+    "system": "elevenlabs",
+    "category": "manual_demo",
+    "audio_path": "output/elevenlabs/manual_demo/manual_demo_01.mp3",
+    "source_text": "The tower stands 300m tall next to the 45m walkway completed in 45m",
+    "risk": "Three instances of m require three different expansions or interpretations across the sentence.",
+    "expected_pronunciation": "300m and 45m walkway: metres; completed in 45m: minutes.",
+    "target_word": "m (three instances)",
+    "expected_ipa": "/\u02c8mi\u02d0t\u0259rz/ then /\u02c8mi\u02d0t\u0259rz/ then /\u02c8m\u026an\u026ats/",
+    "likely_failure": "any m misread -- best single demo sentence for blog post; treat as manual highlight not auto eval",
+    "eval_tier": "manual",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "The tower stands 300 metres tall next to the 45-metre walkway, completed in 45 minutes.",
+    "raw_response": {
+      "text": "The tower stands 300 metres tall next to the 45-metre walkway, completed in 45 minutes.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 71,
+        "output_tokens": 24,
+        "total_tokens": 95,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 71,
+          "text_tokens": 0
+        }
+      }
+    }
+  }
+]

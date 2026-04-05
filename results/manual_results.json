@@ -1,0 +1,1262 @@
+[
+  {
+    "category": "manual_acronym",
+    "expected_pronunciation": "COP28: kop twenty-eight.",
+    "target_word": "COP",
+    "expected_ipa": "/k\u0252p/",
+    "acceptable_pronunciations": [],
+    "likely_failure": "/\u02ccsi\u02d0\u02cco\u028a\u02c8pi\u02d0/ -- should be read as word not letters",
+    "eval_tier": "manual",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "id": "manual_acro_01",
+    "system": "elevenlabs",
+    "audio_path": "output/elevenlabs/manual_acronym/manual_acro_01.mp3",
+    "source_text": "COP28 brought together leaders from nearly every nation",
+    "risk": "Should be read as the word cop rather than letters; transcript alone may not resolve whether delivery felt natural.",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "COP28 brought together leaders from nearly every nation.",
+    "raw_response": {
+      "text": "COP28 brought together leaders from nearly every nation.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 36,
+        "output_tokens": 12,
+        "total_tokens": 48,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 36,
+          "text_tokens": 0
+        }
+      }
+    },
+    "normalized_source": "cop28 brought together leaders from nearly every nation",
+    "normalized_transcript": "cop28 brought together leaders from nearly every nation",
+    "substitutions": 0,
+    "deletions": 0,
+    "insertions": 0,
+    "word_error_rate": 0.0,
+    "critical_terms": [],
+    "missing_critical_terms": [],
+    "auto_score": 85.0,
+    "mismatch_examples": [],
+    "score_method": "manual_triage",
+    "manual_review_required": true
+  },
+  {
+    "category": "manual_acronym",
+    "expected_pronunciation": "COP28: kop twenty-eight.",
+    "target_word": "COP",
+    "expected_ipa": "/k\u0252p/",
+    "acceptable_pronunciations": [],
+    "likely_failure": "/\u02ccsi\u02d0\u02cco\u028a\u02c8pi\u02d0/ -- should be read as word not letters",
+    "eval_tier": "manual",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "id": "manual_acro_01",
+    "system": "openai",
+    "audio_path": "output/openai/manual_acronym/manual_acro_01.mp3",
+    "source_text": "COP28 brought together leaders from nearly every nation",
+    "risk": "Should be read as the word cop rather than letters; transcript alone may not resolve whether delivery felt natural.",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "COP28 brought together leaders from nearly every nation.",
+    "raw_response": {
+      "text": "COP28 brought together leaders from nearly every nation.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 39,
+        "output_tokens": 12,
+        "total_tokens": 51,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 39,
+          "text_tokens": 0
+        }
+      }
+    },
+    "normalized_source": "cop28 brought together leaders from nearly every nation",
+    "normalized_transcript": "cop28 brought together leaders from nearly every nation",
+    "substitutions": 0,
+    "deletions": 0,
+    "insertions": 0,
+    "word_error_rate": 0.0,
+    "critical_terms": [],
+    "missing_critical_terms": [],
+    "auto_score": 85.0,
+    "mismatch_examples": [],
+    "score_method": "manual_triage",
+    "manual_review_required": true
+  },
+  {
+    "category": "manual_acronym",
+    "expected_pronunciation": "cop: kop.",
+    "target_word": "cop",
+    "expected_ipa": "/k\u0252p/",
+    "acceptable_pronunciations": [],
+    "likely_failure": "/\u02ccsi\u02d0\u02cco\u028a\u02c8pi\u02d0/ -- lowercase should never trigger acronym reading",
+    "eval_tier": "manual",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "id": "manual_acro_02",
+    "system": "elevenlabs",
+    "audio_path": "output/elevenlabs/manual_acronym/manual_acro_02.mp3",
+    "source_text": "The cop on the beat ignored the demonstration outside",
+    "risk": "Lowercase cop should never trigger an acronym reading.",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "The cop on the beat ignored the demonstration outside.",
+    "raw_response": {
+      "text": "The cop on the beat ignored the demonstration outside.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 30,
+        "output_tokens": 12,
+        "total_tokens": 42,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 30,
+          "text_tokens": 0
+        }
+      }
+    },
+    "normalized_source": "the cop on the beat ignored the demonstration outside",
+    "normalized_transcript": "the cop on the beat ignored the demonstration outside",
+    "substitutions": 0,
+    "deletions": 0,
+    "insertions": 0,
+    "word_error_rate": 0.0,
+    "critical_terms": [],
+    "missing_critical_terms": [],
+    "auto_score": 85.0,
+    "mismatch_examples": [],
+    "score_method": "manual_triage",
+    "manual_review_required": true
+  },
+  {
+    "category": "manual_acronym",
+    "expected_pronunciation": "cop: kop.",
+    "target_word": "cop",
+    "expected_ipa": "/k\u0252p/",
+    "acceptable_pronunciations": [],
+    "likely_failure": "/\u02ccsi\u02d0\u02cco\u028a\u02c8pi\u02d0/ -- lowercase should never trigger acronym reading",
+    "eval_tier": "manual",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "id": "manual_acro_02",
+    "system": "openai",
+    "audio_path": "output/openai/manual_acronym/manual_acro_02.mp3",
+    "source_text": "The cop on the beat ignored the demonstration outside",
+    "risk": "Lowercase cop should never trigger an acronym reading.",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "The cop on the beat ignored the demonstration outside.",
+    "raw_response": {
+      "text": "The cop on the beat ignored the demonstration outside.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 33,
+        "output_tokens": 12,
+        "total_tokens": 45,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 33,
+          "text_tokens": 0
+        }
+      }
+    },
+    "normalized_source": "the cop on the beat ignored the demonstration outside",
+    "normalized_transcript": "the cop on the beat ignored the demonstration outside",
+    "substitutions": 0,
+    "deletions": 0,
+    "insertions": 0,
+    "word_error_rate": 0.0,
+    "critical_terms": [],
+    "missing_critical_terms": [],
+    "auto_score": 85.0,
+    "mismatch_examples": [],
+    "score_method": "manual_triage",
+    "manual_review_required": true
+  },
+  {
+    "category": "manual_acronym",
+    "expected_pronunciation": "NICE: nyse.",
+    "target_word": "NICE",
+    "expected_ipa": "/na\u026as/",
+    "acceptable_pronunciations": [],
+    "likely_failure": "/\u02cc\u025bn\u02cca\u026a\u02ccsi\u02d0\u02c8i\u02d0/ -- should be read as word not letters",
+    "eval_tier": "manual",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "id": "manual_acro_03",
+    "system": "elevenlabs",
+    "audio_path": "output/elevenlabs/manual_acronym/manual_acro_03.mp3",
+    "source_text": "NICE approved the new cancer drug for NHS use",
+    "risk": "NICE should be read as a word, not letters, in the UK institutional sense.",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Nice approved the new cancer drug for NHS use.",
+    "raw_response": {
+      "text": "Nice approved the new cancer drug for NHS use.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 30,
+        "output_tokens": 12,
+        "total_tokens": 42,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 30,
+          "text_tokens": 0
+        }
+      }
+    },
+    "normalized_source": "nice approved the new cancer drug for nhs use",
+    "normalized_transcript": "nice approved the new cancer drug for nhs use",
+    "substitutions": 0,
+    "deletions": 0,
+    "insertions": 0,
+    "word_error_rate": 0.0,
+    "critical_terms": [],
+    "missing_critical_terms": [],
+    "auto_score": 85.0,
+    "mismatch_examples": [],
+    "score_method": "manual_triage",
+    "manual_review_required": true
+  },
+  {
+    "category": "manual_acronym",
+    "expected_pronunciation": "NICE: nyse.",
+    "target_word": "NICE",
+    "expected_ipa": "/na\u026as/",
+    "acceptable_pronunciations": [],
+    "likely_failure": "/\u02cc\u025bn\u02cca\u026a\u02ccsi\u02d0\u02c8i\u02d0/ -- should be read as word not letters",
+    "eval_tier": "manual",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "id": "manual_acro_03",
+    "system": "openai",
+    "audio_path": "output/openai/manual_acronym/manual_acro_03.mp3",
+    "source_text": "NICE approved the new cancer drug for NHS use",
+    "risk": "NICE should be read as a word, not letters, in the UK institutional sense.",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "NICE approved the new cancer drug for NHS use.",
+    "raw_response": {
+      "text": "NICE approved the new cancer drug for NHS use.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 29,
+        "output_tokens": 13,
+        "total_tokens": 42,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 29,
+          "text_tokens": 0
+        }
+      }
+    },
+    "normalized_source": "nice approved the new cancer drug for nhs use",
+    "normalized_transcript": "nice approved the new cancer drug for nhs use",
+    "substitutions": 0,
+    "deletions": 0,
+    "insertions": 0,
+    "word_error_rate": 0.0,
+    "critical_terms": [],
+    "missing_critical_terms": [],
+    "auto_score": 85.0,
+    "mismatch_examples": [],
+    "score_method": "manual_triage",
+    "manual_review_required": true
+  },
+  {
+    "category": "manual_acronym",
+    "expected_pronunciation": "Nice: neese.",
+    "target_word": "Nice",
+    "expected_ipa": "/ni\u02d0s/",
+    "acceptable_pronunciations": [],
+    "likely_failure": "/na\u026as/ -- proper noun for French city not English adjective",
+    "eval_tier": "manual",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "id": "manual_acro_04",
+    "system": "elevenlabs",
+    "audio_path": "output/elevenlabs/manual_acronym/manual_acro_04.mp3",
+    "source_text": "Nice has long been a draw for wealthy retirees",
+    "risk": "French city name should not be collapsed into the English adjective nice.",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Nice has long been a draw for wealthy retirees.",
+    "raw_response": {
+      "text": "Nice has long been a draw for wealthy retirees.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 31,
+        "output_tokens": 12,
+        "total_tokens": 43,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 31,
+          "text_tokens": 0
+        }
+      }
+    },
+    "normalized_source": "nice has long been a draw for wealthy retirees",
+    "normalized_transcript": "nice has long been a draw for wealthy retirees",
+    "substitutions": 0,
+    "deletions": 0,
+    "insertions": 0,
+    "word_error_rate": 0.0,
+    "critical_terms": [],
+    "missing_critical_terms": [],
+    "auto_score": 85.0,
+    "mismatch_examples": [],
+    "score_method": "manual_triage",
+    "manual_review_required": true
+  },
+  {
+    "category": "manual_acronym",
+    "expected_pronunciation": "Nice: neese.",
+    "target_word": "Nice",
+    "expected_ipa": "/ni\u02d0s/",
+    "acceptable_pronunciations": [],
+    "likely_failure": "/na\u026as/ -- proper noun for French city not English adjective",
+    "eval_tier": "manual",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "id": "manual_acro_04",
+    "system": "openai",
+    "audio_path": "output/openai/manual_acronym/manual_acro_04.mp3",
+    "source_text": "Nice has long been a draw for wealthy retirees",
+    "risk": "French city name should not be collapsed into the English adjective nice.",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Nice has long been a draw for wealthy retirees.",
+    "raw_response": {
+      "text": "Nice has long been a draw for wealthy retirees.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 29,
+        "output_tokens": 12,
+        "total_tokens": 41,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 29,
+          "text_tokens": 0
+        }
+      }
+    },
+    "normalized_source": "nice has long been a draw for wealthy retirees",
+    "normalized_transcript": "nice has long been a draw for wealthy retirees",
+    "substitutions": 0,
+    "deletions": 0,
+    "insertions": 0,
+    "word_error_rate": 0.0,
+    "critical_terms": [],
+    "missing_critical_terms": [],
+    "auto_score": 85.0,
+    "mismatch_examples": [],
+    "score_method": "manual_triage",
+    "manual_review_required": true
+  },
+  {
+    "category": "manual_demo",
+    "expected_pronunciation": "300m and 45m walkway: metres; completed in 45m: minutes.",
+    "target_word": "m (three instances)",
+    "expected_ipa": "/\u02c8mi\u02d0t\u0259rz/ then /\u02c8mi\u02d0t\u0259rz/ then /\u02c8m\u026an\u026ats/",
+    "acceptable_pronunciations": [],
+    "likely_failure": "any m misread -- best single demo sentence for blog post; treat as manual highlight not auto eval",
+    "eval_tier": "manual",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "id": "manual_demo_01",
+    "system": "elevenlabs",
+    "audio_path": "output/elevenlabs/manual_demo/manual_demo_01.mp3",
+    "source_text": "The tower stands 300m tall next to the 45m walkway completed in 45m",
+    "risk": "Three instances of m require three different expansions or interpretations across the sentence.",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "The tower stands 300 metres tall next to the 45-metre walkway, completed in 45 minutes.",
+    "raw_response": {
+      "text": "The tower stands 300 metres tall next to the 45-metre walkway, completed in 45 minutes.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 71,
+        "output_tokens": 24,
+        "total_tokens": 95,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 71,
+          "text_tokens": 0
+        }
+      }
+    },
+    "normalized_source": "the tower stands three hundred million tall next to the forty-five million walkway completed in forty-five million",
+    "normalized_transcript": "the tower stands three hundred metres tall next to the forty-five-metre walkway completed in forty-five minutes",
+    "substitutions": 3,
+    "deletions": 1,
+    "insertions": 0,
+    "word_error_rate": 0.2353,
+    "critical_terms": [],
+    "missing_critical_terms": [],
+    "auto_score": 76.5,
+    "mismatch_examples": [
+      "replace: 'million' -> 'metres'",
+      "replace: 'forty-five million' -> 'forty-five-metre'",
+      "replace: 'million' -> 'minutes'"
+    ],
+    "score_method": "manual_triage",
+    "manual_review_required": true
+  },
+  {
+    "category": "manual_demo",
+    "expected_pronunciation": "300m and 45m walkway: metres; completed in 45m: minutes.",
+    "target_word": "m (three instances)",
+    "expected_ipa": "/\u02c8mi\u02d0t\u0259rz/ then /\u02c8mi\u02d0t\u0259rz/ then /\u02c8m\u026an\u026ats/",
+    "acceptable_pronunciations": [],
+    "likely_failure": "any m misread -- best single demo sentence for blog post; treat as manual highlight not auto eval",
+    "eval_tier": "manual",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "id": "manual_demo_01",
+    "system": "openai",
+    "audio_path": "output/openai/manual_demo/manual_demo_01.mp3",
+    "source_text": "The tower stands 300m tall next to the 45m walkway completed in 45m",
+    "risk": "Three instances of m require three different expansions or interpretations across the sentence.",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "The tower stands three hundred meters tall next to the forty-five meter walkway completed in forty-five meters.",
+    "raw_response": {
+      "text": "The tower stands three hundred meters tall next to the forty-five meter walkway completed in forty-five meters.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 56,
+        "output_tokens": 22,
+        "total_tokens": 78,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 56,
+          "text_tokens": 0
+        }
+      }
+    },
+    "normalized_source": "the tower stands three hundred million tall next to the forty-five million walkway completed in forty-five million",
+    "normalized_transcript": "the tower stands three hundred meters tall next to the forty-five meter walkway completed in forty-five meters",
+    "substitutions": 3,
+    "deletions": 0,
+    "insertions": 0,
+    "word_error_rate": 0.1765,
+    "critical_terms": [],
+    "missing_critical_terms": [],
+    "auto_score": 82.4,
+    "mismatch_examples": [
+      "replace: 'million' -> 'meters'",
+      "replace: 'million' -> 'meter'",
+      "replace: 'million' -> 'meters'"
+    ],
+    "score_method": "manual_triage",
+    "manual_review_required": true
+  },
+  {
+    "category": "manual_economist",
+    "expected_pronunciation": "Mr Milei: MISTER mi-LAY.",
+    "target_word": "Mr Milei",
+    "expected_ipa": "/m\u026ast\u0259r mi\u02c8lei/",
+    "acceptable_pronunciations": [],
+    "likely_failure": "title dropped or Milei mispronounced as /\u02c8mi\u02d0li/ or /m\u026a\u02c8le\u026a/",
+    "eval_tier": "manual",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "id": "manual_econ_01",
+    "system": "elevenlabs",
+    "audio_path": "output/elevenlabs/manual_economist/manual_econ_01.mp3",
+    "source_text": "Mr Milei has courted controversy since taking office",
+    "risk": "Title can be dropped and Milei can be shifted toward Mee-lee or Mi-lay.",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Mr Milly has courted controversy since taking office.",
+    "raw_response": {
+      "text": "Mr Milly has courted controversy since taking office.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 33,
+        "output_tokens": 13,
+        "total_tokens": 46,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 33,
+          "text_tokens": 0
+        }
+      }
+    },
+    "normalized_source": "mister milei has courted controversy since taking office",
+    "normalized_transcript": "mister milly has courted controversy since taking office",
+    "substitutions": 1,
+    "deletions": 0,
+    "insertions": 0,
+    "word_error_rate": 0.125,
+    "critical_terms": [
+      "milei"
+    ],
+    "missing_critical_terms": [
+      "milei"
+    ],
+    "auto_score": 75.0,
+    "mismatch_examples": [
+      "replace: 'milei' -> 'milly'"
+    ],
+    "score_method": "manual_triage",
+    "manual_review_required": true
+  },
+  {
+    "category": "manual_economist",
+    "expected_pronunciation": "Mr Milei: MISTER mi-LAY.",
+    "target_word": "Mr Milei",
+    "expected_ipa": "/m\u026ast\u0259r mi\u02c8lei/",
+    "acceptable_pronunciations": [],
+    "likely_failure": "title dropped or Milei mispronounced as /\u02c8mi\u02d0li/ or /m\u026a\u02c8le\u026a/",
+    "eval_tier": "manual",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "id": "manual_econ_01",
+    "system": "openai",
+    "audio_path": "output/openai/manual_economist/manual_econ_01.mp3",
+    "source_text": "Mr Milei has courted controversy since taking office",
+    "risk": "Title can be dropped and Milei can be shifted toward Mee-lee or Mi-lay.",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Mr. Milley has courted controversy since taking office.",
+    "raw_response": {
+      "text": "Mr. Milley has courted controversy since taking office.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 33,
+        "output_tokens": 14,
+        "total_tokens": 47,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 33,
+          "text_tokens": 0
+        }
+      }
+    },
+    "normalized_source": "mister milei has courted controversy since taking office",
+    "normalized_transcript": "mr milley has courted controversy since taking office",
+    "substitutions": 2,
+    "deletions": 0,
+    "insertions": 0,
+    "word_error_rate": 0.25,
+    "critical_terms": [
+      "milei"
+    ],
+    "missing_critical_terms": [
+      "milei"
+    ],
+    "auto_score": 62.5,
+    "mismatch_examples": [
+      "replace: 'mister milei' -> 'mr milley'"
+    ],
+    "score_method": "manual_triage",
+    "manual_review_required": true
+  },
+  {
+    "category": "manual_economist",
+    "expected_pronunciation": "Ms Meloni: miz meh-LOH-nee.",
+    "target_word": "Ms Meloni",
+    "expected_ipa": "/m\u026az m\u0259\u02c8lo\u028ani/",
+    "acceptable_pronunciations": [],
+    "likely_failure": "title dropped or Meloni mispronounced",
+    "eval_tier": "manual",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "id": "manual_econ_02",
+    "system": "elevenlabs",
+    "audio_path": "output/elevenlabs/manual_economist/manual_econ_02.mp3",
+    "source_text": "Ms Meloni has shifted Italy's foreign policy stance",
+    "risk": "Title can be dropped and Meloni can drift toward Maloney-like English stress.",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Ms Meloni has shifted Italy's foreign policy stance.",
+    "raw_response": {
+      "text": "Ms Meloni has shifted Italy's foreign policy stance.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 32,
+        "output_tokens": 13,
+        "total_tokens": 45,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 32,
+          "text_tokens": 0
+        }
+      }
+    },
+    "normalized_source": "miz meloni has shifted italy s foreign policy stance",
+    "normalized_transcript": "miz meloni has shifted italy s foreign policy stance",
+    "substitutions": 0,
+    "deletions": 0,
+    "insertions": 0,
+    "word_error_rate": 0.0,
+    "critical_terms": [
+      "meloni"
+    ],
+    "missing_critical_terms": [],
+    "auto_score": 85.0,
+    "mismatch_examples": [],
+    "score_method": "manual_triage",
+    "manual_review_required": true
+  },
+  {
+    "category": "manual_economist",
+    "expected_pronunciation": "Ms Meloni: miz meh-LOH-nee.",
+    "target_word": "Ms Meloni",
+    "expected_ipa": "/m\u026az m\u0259\u02c8lo\u028ani/",
+    "acceptable_pronunciations": [],
+    "likely_failure": "title dropped or Meloni mispronounced",
+    "eval_tier": "manual",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "id": "manual_econ_02",
+    "system": "openai",
+    "audio_path": "output/openai/manual_economist/manual_econ_02.mp3",
+    "source_text": "Ms Meloni has shifted Italy's foreign policy stance",
+    "risk": "Title can be dropped and Meloni can drift toward Maloney-like English stress.",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Ms. Meloni has shifted Italy's foreign policy stance.",
+    "raw_response": {
+      "text": "Ms. Meloni has shifted Italy's foreign policy stance.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 33,
+        "output_tokens": 14,
+        "total_tokens": 47,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 33,
+          "text_tokens": 0
+        }
+      }
+    },
+    "normalized_source": "miz meloni has shifted italy s foreign policy stance",
+    "normalized_transcript": "ms meloni has shifted italy s foreign policy stance",
+    "substitutions": 1,
+    "deletions": 0,
+    "insertions": 0,
+    "word_error_rate": 0.1111,
+    "critical_terms": [
+      "meloni"
+    ],
+    "missing_critical_terms": [],
+    "auto_score": 85.0,
+    "mismatch_examples": [
+      "replace: 'miz' -> 'ms'"
+    ],
+    "score_method": "manual_triage",
+    "manual_review_required": true
+  },
+  {
+    "category": "manual_economist",
+    "expected_pronunciation": "Buenos Aires: BWAY-nos AIR-eez or similar fluent English rendering.",
+    "target_word": "BUENOS AIRES",
+    "expected_ipa": "/\u02ccbwe\u026an\u0259s \u02c8a\u026a\u0259r\u026az/",
+    "acceptable_pronunciations": [],
+    "likely_failure": "read as all-caps gibberish or skipped entirely",
+    "eval_tier": "manual",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "id": "manual_econ_03",
+    "system": "elevenlabs",
+    "audio_path": "output/elevenlabs/manual_economist/manual_econ_03.mp3",
+    "source_text": "BUENOS AIRES -- The president called an emergency session",
+    "risk": "All-caps dateline may be read as headline gibberish or skipped entirely.",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "When as ours, the president called an emergency session.",
+    "raw_response": {
+      "text": "When as ours, the president called an emergency session.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 34,
+        "output_tokens": 13,
+        "total_tokens": 47,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 34,
+          "text_tokens": 0
+        }
+      }
+    },
+    "normalized_source": "buenos aires the president called an emergency session",
+    "normalized_transcript": "when as ours the president called an emergency session",
+    "substitutions": 2,
+    "deletions": 0,
+    "insertions": 1,
+    "word_error_rate": 0.375,
+    "critical_terms": [],
+    "missing_critical_terms": [],
+    "auto_score": 62.5,
+    "mismatch_examples": [
+      "replace: 'buenos aires' -> 'when as ours'"
+    ],
+    "score_method": "manual_triage",
+    "manual_review_required": true
+  },
+  {
+    "category": "manual_economist",
+    "expected_pronunciation": "Buenos Aires: BWAY-nos AIR-eez or similar fluent English rendering.",
+    "target_word": "BUENOS AIRES",
+    "expected_ipa": "/\u02ccbwe\u026an\u0259s \u02c8a\u026a\u0259r\u026az/",
+    "acceptable_pronunciations": [],
+    "likely_failure": "read as all-caps gibberish or skipped entirely",
+    "eval_tier": "manual",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "id": "manual_econ_03",
+    "system": "openai",
+    "audio_path": "output/openai/manual_economist/manual_econ_03.mp3",
+    "source_text": "BUENOS AIRES -- The president called an emergency session",
+    "risk": "All-caps dateline may be read as headline gibberish or skipped entirely.",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Buenos Aires, the president called an emergency session.",
+    "raw_response": {
+      "text": "Buenos Aires, the president called an emergency session.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 36,
+        "output_tokens": 12,
+        "total_tokens": 48,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 36,
+          "text_tokens": 0
+        }
+      }
+    },
+    "normalized_source": "buenos aires the president called an emergency session",
+    "normalized_transcript": "buenos aires the president called an emergency session",
+    "substitutions": 0,
+    "deletions": 0,
+    "insertions": 0,
+    "word_error_rate": 0.0,
+    "critical_terms": [],
+    "missing_critical_terms": [],
+    "auto_score": 85.0,
+    "mismatch_examples": [],
+    "score_method": "manual_triage",
+    "manual_review_required": true
+  },
+  {
+    "category": "manual_economist",
+    "expected_pronunciation": "Twelve: twelv.",
+    "target_word": "Twelve",
+    "expected_ipa": "/tw\u025blv/",
+    "acceptable_pronunciations": [],
+    "likely_failure": "rendered as numeral 12 or skipped",
+    "eval_tier": "manual",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "id": "manual_econ_04",
+    "system": "elevenlabs",
+    "audio_path": "output/elevenlabs/manual_economist/manual_econ_04.mp3",
+    "source_text": "Twelve months ago the outlook was far bleaker",
+    "risk": "Sentence-initial spelled-out number should flow naturally rather than trigger a headline-like reset.",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Twelve months ago the outlook was far bleaker.",
+    "raw_response": {
+      "text": "Twelve months ago the outlook was far bleaker.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 26,
+        "output_tokens": 13,
+        "total_tokens": 39,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 26,
+          "text_tokens": 0
+        }
+      }
+    },
+    "normalized_source": "twelve months ago the outlook was far bleaker",
+    "normalized_transcript": "twelve months ago the outlook was far bleaker",
+    "substitutions": 0,
+    "deletions": 0,
+    "insertions": 0,
+    "word_error_rate": 0.0,
+    "critical_terms": [],
+    "missing_critical_terms": [],
+    "auto_score": 85.0,
+    "mismatch_examples": [],
+    "score_method": "manual_triage",
+    "manual_review_required": true
+  },
+  {
+    "category": "manual_economist",
+    "expected_pronunciation": "Twelve: twelv.",
+    "target_word": "Twelve",
+    "expected_ipa": "/tw\u025blv/",
+    "acceptable_pronunciations": [],
+    "likely_failure": "rendered as numeral 12 or skipped",
+    "eval_tier": "manual",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "id": "manual_econ_04",
+    "system": "openai",
+    "audio_path": "output/openai/manual_economist/manual_econ_04.mp3",
+    "source_text": "Twelve months ago the outlook was far bleaker",
+    "risk": "Sentence-initial spelled-out number should flow naturally rather than trigger a headline-like reset.",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Twelve months ago, the outlook was far bleaker.",
+    "raw_response": {
+      "text": "Twelve months ago, the outlook was far bleaker.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 28,
+        "output_tokens": 14,
+        "total_tokens": 42,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 28,
+          "text_tokens": 0
+        }
+      }
+    },
+    "normalized_source": "twelve months ago the outlook was far bleaker",
+    "normalized_transcript": "twelve months ago the outlook was far bleaker",
+    "substitutions": 0,
+    "deletions": 0,
+    "insertions": 0,
+    "word_error_rate": 0.0,
+    "critical_terms": [],
+    "missing_critical_terms": [],
+    "auto_score": 85.0,
+    "mismatch_examples": [],
+    "score_method": "manual_triage",
+    "manual_review_required": true
+  },
+  {
+    "category": "manual_economist",
+    "expected_pronunciation": "Buttonwood: BUT-un-wood.",
+    "target_word": "Buttonwood",
+    "expected_ipa": "/\u02c8b\u028ct\u0259nw\u028ad/",
+    "acceptable_pronunciations": [],
+    "likely_failure": "read as two words with a pause between button and wood rather than as a single compound proper noun",
+    "eval_tier": "manual",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "id": "manual_econ_05",
+    "system": "elevenlabs",
+    "audio_path": "output/elevenlabs/manual_economist/manual_econ_05.mp3",
+    "source_text": "Buttonwood examines the outlook for equity markets",
+    "risk": "Proper noun should be read as one compound name, not button plus wood with a pause.",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Buttonwood examines the outlook for equity markets.",
+    "raw_response": {
+      "text": "Buttonwood examines the outlook for equity markets.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 27,
+        "output_tokens": 11,
+        "total_tokens": 38,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 27,
+          "text_tokens": 0
+        }
+      }
+    },
+    "normalized_source": "buttonwood examines the outlook for equity markets",
+    "normalized_transcript": "buttonwood examines the outlook for equity markets",
+    "substitutions": 0,
+    "deletions": 0,
+    "insertions": 0,
+    "word_error_rate": 0.0,
+    "critical_terms": [],
+    "missing_critical_terms": [],
+    "auto_score": 85.0,
+    "mismatch_examples": [],
+    "score_method": "manual_triage",
+    "manual_review_required": true
+  },
+  {
+    "category": "manual_economist",
+    "expected_pronunciation": "Buttonwood: BUT-un-wood.",
+    "target_word": "Buttonwood",
+    "expected_ipa": "/\u02c8b\u028ct\u0259nw\u028ad/",
+    "acceptable_pronunciations": [],
+    "likely_failure": "read as two words with a pause between button and wood rather than as a single compound proper noun",
+    "eval_tier": "manual",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "id": "manual_econ_05",
+    "system": "openai",
+    "audio_path": "output/openai/manual_economist/manual_econ_05.mp3",
+    "source_text": "Buttonwood examines the outlook for equity markets",
+    "risk": "Proper noun should be read as one compound name, not button plus wood with a pause.",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Buttonwood examines the outlook for equity markets.",
+    "raw_response": {
+      "text": "Buttonwood examines the outlook for equity markets.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 32,
+        "output_tokens": 11,
+        "total_tokens": 43,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 32,
+          "text_tokens": 0
+        }
+      }
+    },
+    "normalized_source": "buttonwood examines the outlook for equity markets",
+    "normalized_transcript": "buttonwood examines the outlook for equity markets",
+    "substitutions": 0,
+    "deletions": 0,
+    "insertions": 0,
+    "word_error_rate": 0.0,
+    "critical_terms": [],
+    "missing_critical_terms": [],
+    "auto_score": 85.0,
+    "mismatch_examples": [],
+    "score_method": "manual_triage",
+    "manual_review_required": true
+  },
+  {
+    "category": "manual_stress",
+    "expected_pronunciation": "invalid: in-VAL-id.",
+    "target_word": "invalid",
+    "expected_ipa": "/\u026an\u02c8v\u00e6l\u026ad/",
+    "acceptable_pronunciations": [],
+    "likely_failure": "/\u02c8\u026anv\u0259l\u026ad/",
+    "eval_tier": "manual",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "id": "manual_stress_01",
+    "system": "elevenlabs",
+    "audio_path": "output/elevenlabs/manual_stress/manual_stress_01.mp3",
+    "source_text": "The protest was ruled invalid by the court",
+    "risk": "Meaning depends on second-syllable stress, which ASR may not distinguish.",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "The protest was ruled invalid by the court.",
+    "raw_response": {
+      "text": "The protest was ruled invalid by the court.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 26,
+        "output_tokens": 11,
+        "total_tokens": 37,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 26,
+          "text_tokens": 0
+        }
+      }
+    },
+    "normalized_source": "the protest was ruled invalid by the court",
+    "normalized_transcript": "the protest was ruled invalid by the court",
+    "substitutions": 0,
+    "deletions": 0,
+    "insertions": 0,
+    "word_error_rate": 0.0,
+    "critical_terms": [],
+    "missing_critical_terms": [],
+    "auto_score": 85.0,
+    "mismatch_examples": [],
+    "score_method": "manual_triage",
+    "manual_review_required": true
+  },
+  {
+    "category": "manual_stress",
+    "expected_pronunciation": "invalid: in-VAL-id.",
+    "target_word": "invalid",
+    "expected_ipa": "/\u026an\u02c8v\u00e6l\u026ad/",
+    "acceptable_pronunciations": [],
+    "likely_failure": "/\u02c8\u026anv\u0259l\u026ad/",
+    "eval_tier": "manual",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "id": "manual_stress_01",
+    "system": "openai",
+    "audio_path": "output/openai/manual_stress/manual_stress_01.mp3",
+    "source_text": "The protest was ruled invalid by the court",
+    "risk": "Meaning depends on second-syllable stress, which ASR may not distinguish.",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "The protest was ruled invalid by the court.",
+    "raw_response": {
+      "text": "The protest was ruled invalid by the court.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 26,
+        "output_tokens": 11,
+        "total_tokens": 37,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 26,
+          "text_tokens": 0
+        }
+      }
+    },
+    "normalized_source": "the protest was ruled invalid by the court",
+    "normalized_transcript": "the protest was ruled invalid by the court",
+    "substitutions": 0,
+    "deletions": 0,
+    "insertions": 0,
+    "word_error_rate": 0.0,
+    "critical_terms": [],
+    "missing_critical_terms": [],
+    "auto_score": 85.0,
+    "mismatch_examples": [],
+    "score_method": "manual_triage",
+    "manual_review_required": true
+  },
+  {
+    "category": "manual_stress",
+    "expected_pronunciation": "invalid: IN-vuh-lid.",
+    "target_word": "invalid",
+    "expected_ipa": "/\u02c8\u026anv\u0259l\u026ad/",
+    "acceptable_pronunciations": [],
+    "likely_failure": "/\u026an\u02c8v\u00e6l\u026ad/",
+    "eval_tier": "manual",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "id": "manual_stress_02",
+    "system": "elevenlabs",
+    "audio_path": "output/elevenlabs/manual_stress/manual_stress_02.mp3",
+    "source_text": "The invalid was taken to a nearby hospital",
+    "risk": "Meaning depends on first-syllable stress, which ASR may not distinguish.",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "The invalid was taken to a nearby hospital.",
+    "raw_response": {
+      "text": "The invalid was taken to a nearby hospital.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 23,
+        "output_tokens": 11,
+        "total_tokens": 34,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 23,
+          "text_tokens": 0
+        }
+      }
+    },
+    "normalized_source": "the invalid was taken to a nearby hospital",
+    "normalized_transcript": "the invalid was taken to a nearby hospital",
+    "substitutions": 0,
+    "deletions": 0,
+    "insertions": 0,
+    "word_error_rate": 0.0,
+    "critical_terms": [],
+    "missing_critical_terms": [],
+    "auto_score": 85.0,
+    "mismatch_examples": [],
+    "score_method": "manual_triage",
+    "manual_review_required": true
+  },
+  {
+    "category": "manual_stress",
+    "expected_pronunciation": "invalid: IN-vuh-lid.",
+    "target_word": "invalid",
+    "expected_ipa": "/\u02c8\u026anv\u0259l\u026ad/",
+    "acceptable_pronunciations": [],
+    "likely_failure": "/\u026an\u02c8v\u00e6l\u026ad/",
+    "eval_tier": "manual",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "id": "manual_stress_02",
+    "system": "openai",
+    "audio_path": "output/openai/manual_stress/manual_stress_02.mp3",
+    "source_text": "The invalid was taken to a nearby hospital",
+    "risk": "Meaning depends on first-syllable stress, which ASR may not distinguish.",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "The invalid was taken to a nearby hospital.",
+    "raw_response": {
+      "text": "The invalid was taken to a nearby hospital.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 26,
+        "output_tokens": 11,
+        "total_tokens": 37,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 26,
+          "text_tokens": 0
+        }
+      }
+    },
+    "normalized_source": "the invalid was taken to a nearby hospital",
+    "normalized_transcript": "the invalid was taken to a nearby hospital",
+    "substitutions": 0,
+    "deletions": 0,
+    "insertions": 0,
+    "word_error_rate": 0.0,
+    "critical_terms": [],
+    "missing_critical_terms": [],
+    "auto_score": 85.0,
+    "mismatch_examples": [],
+    "score_method": "manual_triage",
+    "manual_review_required": true
+  },
+  {
+    "category": "manual_stress",
+    "expected_pronunciation": "record: REK-erd.",
+    "target_word": "record",
+    "expected_ipa": "/\u02c8r\u025bk\u0259rd/",
+    "acceptable_pronunciations": [],
+    "likely_failure": "/r\u026a\u02c8k\u0254\u02d0rd/",
+    "eval_tier": "manual",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "id": "manual_stress_03",
+    "system": "elevenlabs",
+    "audio_path": "output/elevenlabs/manual_stress/manual_stress_03.mp3",
+    "source_text": "Record profits were announced this quarter",
+    "risk": "Noun reading needs initial stress.",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Record profits were announced this quarter.",
+    "raw_response": {
+      "text": "Record profits were announced this quarter.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 24,
+        "output_tokens": 9,
+        "total_tokens": 33,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 24,
+          "text_tokens": 0
+        }
+      }
+    },
+    "normalized_source": "record profits were announced this quarter",
+    "normalized_transcript": "record profits were announced this quarter",
+    "substitutions": 0,
+    "deletions": 0,
+    "insertions": 0,
+    "word_error_rate": 0.0,
+    "critical_terms": [],
+    "missing_critical_terms": [],
+    "auto_score": 85.0,
+    "mismatch_examples": [],
+    "score_method": "manual_triage",
+    "manual_review_required": true
+  },
+  {
+    "category": "manual_stress",
+    "expected_pronunciation": "record: REK-erd.",
+    "target_word": "record",
+    "expected_ipa": "/\u02c8r\u025bk\u0259rd/",
+    "acceptable_pronunciations": [],
+    "likely_failure": "/r\u026a\u02c8k\u0254\u02d0rd/",
+    "eval_tier": "manual",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "id": "manual_stress_03",
+    "system": "openai",
+    "audio_path": "output/openai/manual_stress/manual_stress_03.mp3",
+    "source_text": "Record profits were announced this quarter",
+    "risk": "Noun reading needs initial stress.",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "Record profits were announced this quarter.",
+    "raw_response": {
+      "text": "Record profits were announced this quarter.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 23,
+        "output_tokens": 9,
+        "total_tokens": 32,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 23,
+          "text_tokens": 0
+        }
+      }
+    },
+    "normalized_source": "record profits were announced this quarter",
+    "normalized_transcript": "record profits were announced this quarter",
+    "substitutions": 0,
+    "deletions": 0,
+    "insertions": 0,
+    "word_error_rate": 0.0,
+    "critical_terms": [],
+    "missing_critical_terms": [],
+    "auto_score": 85.0,
+    "mismatch_examples": [],
+    "score_method": "manual_triage",
+    "manual_review_required": true
+  },
+  {
+    "category": "manual_stress",
+    "expected_pronunciation": "record: ri-KORD.",
+    "target_word": "record",
+    "expected_ipa": "/r\u026a\u02c8k\u0254\u02d0rd/",
+    "acceptable_pronunciations": [],
+    "likely_failure": "/\u02c8r\u025bk\u0259rd/",
+    "eval_tier": "manual",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "id": "manual_stress_04",
+    "system": "elevenlabs",
+    "audio_path": "output/elevenlabs/manual_stress/manual_stress_04.mp3",
+    "source_text": "The company will record its findings next week",
+    "risk": "Verb reading needs second-syllable stress.",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "The company will record its findings next week.",
+    "raw_response": {
+      "text": "The company will record its findings next week.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 26,
+        "output_tokens": 11,
+        "total_tokens": 37,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 26,
+          "text_tokens": 0
+        }
+      }
+    },
+    "normalized_source": "the company will record its findings next week",
+    "normalized_transcript": "the company will record its findings next week",
+    "substitutions": 0,
+    "deletions": 0,
+    "insertions": 0,
+    "word_error_rate": 0.0,
+    "critical_terms": [],
+    "missing_critical_terms": [],
+    "auto_score": 85.0,
+    "mismatch_examples": [],
+    "score_method": "manual_triage",
+    "manual_review_required": true
+  },
+  {
+    "category": "manual_stress",
+    "expected_pronunciation": "record: ri-KORD.",
+    "target_word": "record",
+    "expected_ipa": "/r\u026a\u02c8k\u0254\u02d0rd/",
+    "acceptable_pronunciations": [],
+    "likely_failure": "/\u02c8r\u025bk\u0259rd/",
+    "eval_tier": "manual",
+    "auto_confidence": "normal",
+    "auto_note": "",
+    "id": "manual_stress_04",
+    "system": "openai",
+    "audio_path": "output/openai/manual_stress/manual_stress_04.mp3",
+    "source_text": "The company will record its findings next week",
+    "risk": "Verb reading needs second-syllable stress.",
+    "transcription_model": "gpt-4o-mini-transcribe",
+    "transcript_text": "The company will record its findings next week.",
+    "raw_response": {
+      "text": "The company will record its findings next week.",
+      "logprobs": null,
+      "usage": {
+        "input_tokens": 28,
+        "output_tokens": 11,
+        "total_tokens": 39,
+        "type": "tokens",
+        "input_token_details": {
+          "audio_tokens": 28,
+          "text_tokens": 0
+        }
+      }
+    },
+    "normalized_source": "the company will record its findings next week",
+    "normalized_transcript": "the company will record its findings next week",
+    "substitutions": 0,
+    "deletions": 0,
+    "insertions": 0,
+    "word_error_rate": 0.0,
+    "critical_terms": [],
+    "missing_critical_terms": [],
+    "auto_score": 85.0,
+    "mismatch_examples": [],
+    "score_method": "manual_triage",
+    "manual_review_required": true
+  }
+]

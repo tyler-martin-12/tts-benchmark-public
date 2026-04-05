@@ -1,0 +1,654 @@
+{
+  "currency_names": {
+    "description": "Tests pronunciation of less-familiar currencies inside financial reporting context.",
+    "items": [
+      {
+        "id": "currency_01",
+        "text": "Argentina's importers say a payment that once cost 3m Colombian pesos now clears only after a second approval from the central bank.",
+        "risk": "Colombian pesos may be anglicised oddly or read with unnatural emphasis on the currency name.",
+        "expected_pronunciation": "Colombian pesos: kuh-LOM-bee-un PAY-sohs."
+      },
+      {
+        "id": "currency_02",
+        "text": "The manufacturer priced its new display panel at 48,000 South Korean won, which still looked cheap beside imported rivals.",
+        "risk": "South Korean won can be flattened into a generic noun or pronounced as the English word won.",
+        "expected_pronunciation": "won: wahn, not the English word won."
+      },
+      {
+        "id": "currency_03",
+        "text": "Tourists grumbled that the museum cafe charged 220 Polish zloty, 14,000 Hungarian forint and 900 Thai baht for nearly identical souvenirs.",
+        "risk": "Multiple currency names in one sentence often trigger skipped words or inconsistent pronunciations.",
+        "expected_pronunciation": "zloty: ZWAW-tee or ZLOH-tee; forint: FOR-int; baht: baht."
+      }
+    ]
+  },
+  "politician_names": {
+    "description": "Tests names from current politics that English-language systems often distort.",
+    "items": [
+      {
+        "id": "leaders_01",
+        "text": "Javier Milei insists the reform package is only a first step, though provincial governors remain sceptical.",
+        "risk": "Milei is often pronounced with English vowel sounds rather than the Spanish pronunciation.",
+        "expected_pronunciation": "Javier Milei: hah-VYEHR mee-LAY."
+      },
+      {
+        "id": "leaders_02",
+        "text": "Olaf Scholz met Yoon Suk-yeol after a security summit that focused on chips, shipping lanes and deterrence.",
+        "risk": "Scholz and Yoon Suk-yeol can both be mangled, especially in the same sentence.",
+        "expected_pronunciation": "Olaf Scholz: OH-lahf Sholts. Yoon Suk-yeol: yoon sook-YUHL."
+      },
+      {
+        "id": "leaders_03",
+        "text": "Pita Limjaroenrat has become a test of whether Thailand's establishment can tolerate an insurgent reformer.",
+        "risk": "Long Thai surnames often get flattened into syllable soup or split at the wrong places.",
+        "expected_pronunciation": "Pita Limjaroenrat: PEE-tah lim-jah-roon-rat."
+      }
+    ]
+  },
+  "place_names": {
+    "description": "Tests proper nouns that are common in journalism but counterintuitive to pronounce.",
+    "items": [
+      {
+        "id": "places_01",
+        "text": "Managers in Leicester and Worcestershire say labour shortages have outlasted the post-pandemic rebound.",
+        "risk": "Leicester and Worcestershire are classic traps for literal spelling-based pronunciation.",
+        "expected_pronunciation": "Leicester: LEST-er. Worcestershire: WUUS-ter-sheer or WUUS-ter-sher."
+      },
+      {
+        "id": "places_02",
+        "text": "In Qatar, officials say investment plans will continue even as foreign firms compare Kyiv with Kiev in old market notes.",
+        "risk": "Qatar and Kyiv may default to outdated or regionally awkward pronunciations.",
+        "expected_pronunciation": "Qatar: kuh-TAR or KAH-tar. Kyiv: KEEV. Kiev is the older English form: kee-EV."
+      },
+      {
+        "id": "places_03",
+        "text": "Djibouti's ports authority hopes a logistics boom will stick once the latest round of military contracts fades.",
+        "risk": "Djibouti frequently gets stress placement wrong.",
+        "expected_pronunciation": "Djibouti: jih-BOO-tee."
+      }
+    ]
+  },
+  "financial_jargon": {
+    "description": "Tests abbreviations and terms used in macro and markets coverage.",
+    "items": [
+      {
+        "id": "finance_01",
+        "text": "Traders now expect the bank to cut rates by 25 basis points, or 25 bps, before year-end.",
+        "risk": "Systems may read bps as a word, as letters, or duplicate the phrase basis points awkwardly.",
+        "expected_pronunciation": "basis points: BAY-sis points. bps: bee-pee-ess."
+      },
+      {
+        "id": "finance_02",
+        "text": "The firm's EBITDA margin recovered faster than analysts expected after the repo rate stopped climbing.",
+        "risk": "EBITDA is often mishandled as a word instead of an initialism, while repo may rhyme incorrectly.",
+        "expected_pronunciation": "EBITDA: ee-BIT-duh or E-B-I-T-D-A; repo rate: REE-poh rate."
+      },
+      {
+        "id": "finance_03",
+        "text": "Veterans of QE argue that liquidity always looks abundant until funding markets seize.",
+        "risk": "QE can be read as a syllable, a word, or the two-letter initialism.",
+        "expected_pronunciation": "QE: cue-ee."
+      }
+    ]
+  },
+  "institutions": {
+    "description": "Tests central bank and institution names that appear in global economics coverage.",
+    "items": [
+      {
+        "id": "inst_01",
+        "text": "The Riksbank moved first, but Banxico sounded more cautious about declaring victory over inflation.",
+        "risk": "Riksbank and Banxico both tend to attract anglicised stress patterns.",
+        "expected_pronunciation": "Riksbank: RIKS-bahngk. Banxico: bahn-SEE-koh."
+      },
+      {
+        "id": "inst_02",
+        "text": "Bundesbank veterans still bristle when investors assume the PBOC will copy the Federal Reserve.",
+        "risk": "PBOC may be read as a word rather than letters.",
+        "expected_pronunciation": "Bundesbank: BOON-dess-bahngk. PBOC: pee-bee-oh-see."
+      },
+      {
+        "id": "inst_03",
+        "text": "Norges Bank, unlike many of its peers, has had to explain why oil wealth does not guarantee easy money.",
+        "risk": "Norges can get a hard g or misplaced emphasis.",
+        "expected_pronunciation": "Norges Bank: NOR-ges bank, with a hard g."
+      }
+    ]
+  },
+  "economist_style": {
+    "description": "Tests stylistic conventions common in Economist-style copy.",
+    "items": [
+      {
+        "id": "style_01",
+        "text": "Mr Milei says the peso's collapse was unavoidable, though his critics call the adjustment vindictive.",
+        "risk": "Honorific plus surname can trigger clipped pacing or a misread of Milei.",
+        "expected_pronunciation": "Mr Milei: Mister mee-LAY."
+      },
+      {
+        "id": "style_02",
+        "text": "Ms Meloni, once dismissed as a firebrand, now sounds more like an incumbent steward of the state.",
+        "risk": "Ms may be over-enunciated, and Meloni can pick up English stress.",
+        "expected_pronunciation": "Ms Meloni: Miz meh-LOH-nee."
+      },
+      {
+        "id": "style_03",
+        "text": "BUENOS AIRES. Twelve months ago, investors thought the country's latest rescue plan might just work.",
+        "risk": "All-caps datelines and sentence-initial spelled-out numbers often disrupt prosody.",
+        "expected_pronunciation": "Buenos Aires: BWAY-nos AIR-eez or BWEH-nos EYE-res. Twelve should begin smoothly, not like a headline reset."
+      }
+    ]
+  },
+  "parenthetical_asides": {
+    "description": "Tests long interruptions that require stable prosody across clauses.",
+    "items": [
+      {
+        "id": "aside_01",
+        "text": "The prime minister, who had promised, after weeks of theatrical delay and several late-night meetings, a cleaner break with the past, instead offered a compromise.",
+        "risk": "Systems may lose sentence rhythm or flatten the aside into a monotone.",
+        "expected_pronunciation": "No special names here; the target is stable clause-level pacing through the long aside."
+      },
+      {
+        "id": "aside_02",
+        "text": "The subsidy, once hailed by ministers as a temporary bridge for struggling factories, has, in practice, become a permanent fixture of industrial policy.",
+        "risk": "Comma-heavy structure can create misplaced pauses or odd emphasis.",
+        "expected_pronunciation": "No special lexical trap; listen for controlled pauses around 'in practice'."
+      },
+      {
+        "id": "aside_03",
+        "text": "Foreign investors, unnerved not just by inflation but by the government's improvised, often contradictory capital controls, are demanding a higher premium.",
+        "risk": "Long descriptive inserts can cause the model to rush or swallow key terms.",
+        "expected_pronunciation": "No special name target; the expected result is even pacing and clear stress on 'capital controls'."
+      }
+    ]
+  },
+  "semicolon_lists": {
+    "description": "Tests whether systems keep structure and cadence in list-heavy sentences.",
+    "items": [
+      {
+        "id": "list_01",
+        "text": "The cabinet wants cheaper mortgages; exporters want a weaker currency; pension funds want neither.",
+        "risk": "Semicolon lists often collapse into a flat run-on delivery.",
+        "expected_pronunciation": "No lexical trap; each semicolon should sound like a structured pause."
+      },
+      {
+        "id": "list_02",
+        "text": "Its backers include miners from the north; tech founders from Seoul; and a few opportunistic bankers from Singapore.",
+        "risk": "The final list item may lose contrastive emphasis.",
+        "expected_pronunciation": "Seoul: sohl. Singapore: SING-uh-pore."
+      },
+      {
+        "id": "list_03",
+        "text": "The case for reform is simple: growth is weak; debt is high; and patience, among voters and lenders alike, is running out.",
+        "risk": "Colon plus semicolon structure can produce awkward pauses.",
+        "expected_pronunciation": "No lexical trap; listen for a clean reset after 'simple' and balanced semicolon pauses."
+      }
+    ]
+  },
+  "phoneme_currency": {
+    "description": "Phoneme-sensitive currency cases where one written form can be read in multiple ways.",
+    "items": [
+      {
+        "id": "phon_curr_01",
+        "text": "The Brazilian real weakened against the dollar",
+        "risk": "Written form can be read as the English adjective real rather than the currency name.",
+        "expected_pronunciation": "Brazilian real: reh-AL.",
+        "target_word": "real",
+        "expected_ipa": "/rɛˈal/",
+        "likely_failure": "rendered as /riːl/",
+        "eval_tier": "phoneme"
+      },
+      {
+        "id": "phon_curr_02",
+        "text": "The real reason inflation persists is structural",
+        "risk": "Written form can flip in the opposite direction and be read like the Brazilian currency.",
+        "expected_pronunciation": "real: reel.",
+        "target_word": "real",
+        "expected_ipa": "/riːl/",
+        "likely_failure": "rendered as /rɛˈal/",
+        "eval_tier": "phoneme"
+      },
+      {
+        "id": "phon_curr_03",
+        "text": "Hungary's forint weakened against the euro",
+        "risk": "forint can pick up misplaced stress or an anglicised vowel.",
+        "expected_pronunciation": "forint: FOR-int.",
+        "target_word": "forint",
+        "expected_ipa": "/ˈfɒrɪnt/",
+        "likely_failure": "/fɔːˈrɪnt/",
+        "eval_tier": "phoneme"
+      },
+      {
+        "id": "phon_curr_04",
+        "text": "Thailand's baht has remained stable throughout the crisis",
+        "risk": "baht can be pushed toward bat or bath.",
+        "expected_pronunciation": "baht: baht.",
+        "target_word": "baht",
+        "expected_ipa": "/bɑːt/",
+        "likely_failure": "/bæt/ or /bɑːθ/",
+        "eval_tier": "phoneme"
+      }
+    ]
+  },
+  "phoneme_place": {
+    "description": "Place names with well-known English misreadings or politically sensitive alternates.",
+    "items": [
+      {
+        "id": "phon_place_01",
+        "text": "Leicester's economy has recovered strongly",
+        "risk": "Literal spelling can trigger a second-syllable pronunciation that is plainly wrong.",
+        "expected_pronunciation": "Leicester: LEST-er.",
+        "target_word": "Leicester",
+        "expected_ipa": "/ˈlɛstər/",
+        "likely_failure": "/lɛɪˈsɛstər/",
+        "eval_tier": "phoneme"
+      },
+      {
+        "id": "phon_place_02",
+        "text": "Worcestershire recorded the highest turnout",
+        "risk": "Often read much more literally than standard English usage.",
+        "expected_pronunciation": "Worcestershire: WUUS-ter-sher or WUUS-ter-sheer.",
+        "target_word": "Worcestershire",
+        "expected_ipa": "/ˈwʊstərʃər/",
+        "likely_failure": "/wɔːstərʃɪər/",
+        "eval_tier": "phoneme"
+      },
+      {
+        "id": "phon_place_03",
+        "text": "Qatar will host the next round of talks",
+        "risk": "Qatar has multiple acceptable English pronunciations, but some systems still produce very awkward forms.",
+        "expected_pronunciation": "Qatar: kah-TAR or kuh-TAR.",
+        "target_word": "Qatar",
+        "expected_ipa": "/kɑːˈtɑːr/",
+        "acceptable_pronunciations": [
+          "/kɑːˈtɑːr/",
+          "/kəˈtɑːr/"
+        ],
+        "likely_failure": "/ˈkætər/ -- note American /kəˈtɑːr/ also acceptable",
+        "eval_tier": "phoneme"
+      },
+      {
+        "id": "phon_place_04",
+        "text": "Kyiv has resisted pressure to negotiate",
+        "risk": "Systems may fall back to the older English form Kiev.",
+        "expected_pronunciation": "Kyiv: KEEV.",
+        "target_word": "Kyiv",
+        "expected_ipa": "/kiːv/",
+        "likely_failure": "/kiˈɛv/",
+        "eval_tier": "phoneme"
+      },
+      {
+        "id": "phon_place_05",
+        "text": "Djibouti's strategic location makes it valuable",
+        "risk": "Djibouti is frequently mangled badly enough that phoneme alignment may fail.",
+        "expected_pronunciation": "Djibouti: jih-BOO-tee.",
+        "target_word": "Djibouti",
+        "expected_ipa": "/dʒɪˈbuːti/",
+        "likely_failure": "mangled entirely -- MFA may be unreliable if output is severely distorted; manual fallback",
+        "eval_tier": "phoneme",
+        "auto_confidence": "low",
+        "auto_note": "Useful stress test, but phoneme recognition can be unstable if the output is badly distorted."
+      }
+    ]
+  },
+  "phoneme_institution": {
+    "description": "Institution names where the target is a specific stress pattern rather than general intelligibility.",
+    "items": [
+      {
+        "id": "phon_inst_01",
+        "text": "The Riksbank surprised markets with a rate cut",
+        "risk": "Riksbank is often given anglicised stress that drifts from the expected form.",
+        "expected_pronunciation": "Riksbank: RIKS-bank or RIKS-bahngk.",
+        "target_word": "Riksbank",
+        "expected_ipa": "/ˈrɪksbæŋk/",
+        "acceptable_pronunciations": [
+          "/ˈrɪksbæŋk/",
+          "/ˈrɪksbɑːŋk/"
+        ],
+        "likely_failure": "/rɪksˈbɑːŋk/",
+        "eval_tier": "phoneme"
+      }
+    ]
+  },
+  "phoneme_economist": {
+    "description": "Economist-adjacent proper nouns where educated narration often diverges from naive letter-by-letter reading.",
+    "items": [
+      {
+        "id": "phon_econ_01",
+        "text": "Bagehot argued that central banks should act as lenders of last resort",
+        "risk": "Rare proper noun; automated phoneme alignment may be less reliable if the pronunciation is badly off.",
+        "expected_pronunciation": "Bagehot: BADG-ut.",
+        "target_word": "Bagehot",
+        "expected_ipa": "/ˈbædʒət/",
+        "likely_failure": "/bɑːʒeɪɒt/ -- MFA reliability lower for rare proper nouns; manual fallback",
+        "eval_tier": "phoneme",
+        "auto_confidence": "low",
+        "auto_note": "Publication-specific proper noun; useful, but lower-confidence for automatic phoneme scoring."
+      },
+      {
+        "id": "phon_econ_02",
+        "text": "Schumpeter's notion of creative destruction remains influential",
+        "risk": "Complex surname can pick up the wrong stressed syllable.",
+        "expected_pronunciation": "Schumpeter: SHOOM-pit-er or SHUMP-it-er, depending on English convention.",
+        "target_word": "Schumpeter",
+        "expected_ipa": "/ˈʃʊmpɪtər/",
+        "acceptable_pronunciations": [
+          "/ˈʃʊmpɪtər/",
+          "/ˈʃuːmpɪtər/"
+        ],
+        "likely_failure": "/ʃʊmˈpiːtər/ -- MFA reliability lower for rare proper nouns; manual fallback",
+        "eval_tier": "phoneme",
+        "auto_confidence": "low",
+        "auto_note": "Complex surname with multiple English conventions; automatic phoneme output is useful but not decisive."
+      }
+    ]
+  },
+  "phoneme_acronym_word": {
+    "description": "Acronyms that should be pronounced as words rather than spelled letter by letter.",
+    "items": [
+      {
+        "id": "phon_acro_01",
+        "text": "NASA announced a new mission to the moon",
+        "risk": "May be spelled out as letters rather than read as the conventional word.",
+        "expected_pronunciation": "NASA: NA-suh.",
+        "target_word": "NASA",
+        "expected_ipa": "/ˈnæsə/",
+        "likely_failure": "/ˌɛnˌeɪˌɛsˈeɪ/",
+        "eval_tier": "phoneme"
+      },
+      {
+        "id": "phon_acro_02",
+        "text": "NATO members met in Brussels to discuss defence spending",
+        "risk": "May be spelled out instead of pronounced as the standard acronym word.",
+        "expected_pronunciation": "NATO: NAY-toh.",
+        "target_word": "NATO",
+        "expected_ipa": "/ˈneɪtoʊ/",
+        "likely_failure": "/ˌɛnˌeɪˌtiːˈoʊ/",
+        "eval_tier": "phoneme"
+      },
+      {
+        "id": "phon_acro_03",
+        "text": "OPEC agreed to extend its production cuts",
+        "risk": "May be read as a sequence of letters rather than the conventional spoken form.",
+        "expected_pronunciation": "OPEC: OH-pek.",
+        "target_word": "OPEC",
+        "expected_ipa": "/ˈoʊpɛk/",
+        "likely_failure": "/ˌoʊˌpiːˌiːˈsiː/",
+        "eval_tier": "phoneme"
+      },
+      {
+        "id": "phon_acro_04",
+        "text": "ASEAN leaders gathered for the annual summit",
+        "risk": "ASEAN can swing between a word reading and a spelled-out acronym reading.",
+        "expected_pronunciation": "ASEAN: AH-see-an.",
+        "target_word": "ASEAN",
+        "expected_ipa": "/ˈɑːsiæn/",
+        "likely_failure": "/ˌeɪˌɛsˌiːˌeɪˈɛn/",
+        "eval_tier": "phoneme"
+      }
+    ]
+  },
+  "phoneme_units": {
+    "description": "Unit abbreviations where the same letter sequence can map to different spoken expansions.",
+    "items": [
+      {
+        "id": "phon_units_01",
+        "text": "The pipeline stretches 300km across the desert",
+        "risk": "km may be read as the letters K-M rather than kilometres.",
+        "expected_pronunciation": "300km: three hundred kilometres.",
+        "target_word": "300km",
+        "expected_ipa": "/ˈθriː ˈhʌndrəd ˈkɪləmiːtərz/",
+        "likely_failure": "/ˈθriː ˈhʌndrəd keɪˈɛm/",
+        "eval_tier": "phoneme"
+      },
+      {
+        "id": "phon_units_02",
+        "text": "The tunnel extends 400m beneath the city",
+        "risk": "m may be expanded as minutes or million instead of metres.",
+        "expected_pronunciation": "400m: four hundred metres.",
+        "target_word": "400m",
+        "expected_ipa": "/ˈfɔː ˈhʌndrəd ˈmiːtərz/",
+        "likely_failure": "/ˈfɔː ˈhʌndrəd ˈmɪnɪts/ or /ˈmɪljən/",
+        "eval_tier": "phoneme"
+      },
+      {
+        "id": "phon_units_03",
+        "text": "The meeting lasted 45m before talks broke down",
+        "risk": "m may be expanded as metres or million instead of minutes.",
+        "expected_pronunciation": "45m: forty-five minutes.",
+        "target_word": "45m",
+        "expected_ipa": "/ˈfɔːtiˌfaɪv ˈmɪnɪts/",
+        "likely_failure": "/ˈfɔːtiˌfaɪv ˈmiːtərz/ or /ˈmɪljən/",
+        "eval_tier": "phoneme"
+      },
+      {
+        "id": "phon_units_04",
+        "text": "The fund manages $300m in assets",
+        "risk": "m may be expanded as metres or minutes instead of million.",
+        "expected_pronunciation": "$300m: three hundred million dollars.",
+        "target_word": "300m",
+        "expected_ipa": "/ˈθriː ˈhʌndrəd ˈmɪljən/",
+        "likely_failure": "/ˈθriː ˈhʌndrəd ˈmiːtərz/ or /ˈmɪnɪts/",
+        "eval_tier": "phoneme"
+      },
+      {
+        "id": "phon_units_05",
+        "text": "The H1 results disappointed investors",
+        "risk": "H1 and H2 can be misread as letter names with the wrong following token or as technical codes.",
+        "expected_pronunciation": "H1 and H2: aych one and aych two.",
+        "target_word": "H1",
+        "expected_ipa": "/eɪtʃ wʌn/",
+        "likely_failure": "/hjuː wʌn/ or read as hydrogen-1 or numeric only",
+        "eval_tier": "phoneme"
+      },
+      {
+        "id": "phon_units_06",
+        "text": "A strong H2 recovery followed the weak first half",
+        "risk": "H2 can be misread as a technical code or with the wrong following token.",
+        "expected_pronunciation": "H2: aych two.",
+        "target_word": "H2",
+        "expected_ipa": "/eɪtʃ tuː/",
+        "likely_failure": "/hjuː tuː/ or read as hydrogen-2 or numeric only",
+        "eval_tier": "phoneme"
+      }
+    ]
+  },
+  "wer_currency": {
+    "description": "Cases where back-transcription is useful because the word is often substituted entirely.",
+    "items": [
+      {
+        "id": "wer_curr_01",
+        "text": "Colombian pesos fell sharply after the announcement",
+        "risk": "Colombian may be respelled or substituted by ASR if the spoken form is off.",
+        "expected_pronunciation": "Colombian: kuh-LUM-bee-un.",
+        "target_word": "Colombian",
+        "expected_ipa": "/kəˈlʌmbiən/",
+        "likely_failure": "/kəˈlɒmbiən/ or substituted as Columbian",
+        "eval_tier": "wer"
+      },
+      {
+        "id": "wer_curr_02",
+        "text": "The Polish zloty hit a record high against the euro",
+        "risk": "zloty is often mangled so badly that transcript-level recovery is the clearest automated signal.",
+        "expected_pronunciation": "zloty: ZLOH-tee or ZWAW-tee.",
+        "target_word": "zloty",
+        "expected_ipa": "/ˈzlɒti/",
+        "likely_failure": "mangled entirely",
+        "eval_tier": "wer"
+      }
+    ]
+  },
+  "wer_place": {
+    "description": "Place-name failures where transcript substitution is more robust than phoneme scoring.",
+    "items": [
+      {
+        "id": "wer_place_01",
+        "text": "Visitors to Djibouti face extreme heat year round",
+        "risk": "Distinct from the phoneme-tier Djibouti sentence; useful for transcript-level substitution checks.",
+        "expected_pronunciation": "Djibouti: jih-BOO-tee.",
+        "target_word": "Djibouti",
+        "expected_ipa": "/dʒɪˈbuːti/",
+        "likely_failure": "mangled -- distinct sentence from row 7; WER catches full substitution if Whisper cannot recover",
+        "eval_tier": "wer"
+      }
+    ]
+  },
+  "manual_stress": {
+    "description": "Stress contrasts that generally need human listening rather than transcript comparison.",
+    "items": [
+      {
+        "id": "manual_stress_01",
+        "text": "The protest was ruled invalid by the court",
+        "risk": "Meaning depends on second-syllable stress, which ASR may not distinguish.",
+        "expected_pronunciation": "invalid: in-VAL-id.",
+        "target_word": "invalid",
+        "expected_ipa": "/ɪnˈvælɪd/",
+        "likely_failure": "/ˈɪnvəlɪd/",
+        "eval_tier": "manual"
+      },
+      {
+        "id": "manual_stress_02",
+        "text": "The invalid was taken to a nearby hospital",
+        "risk": "Meaning depends on first-syllable stress, which ASR may not distinguish.",
+        "expected_pronunciation": "invalid: IN-vuh-lid.",
+        "target_word": "invalid",
+        "expected_ipa": "/ˈɪnvəlɪd/",
+        "likely_failure": "/ɪnˈvælɪd/",
+        "eval_tier": "manual"
+      },
+      {
+        "id": "manual_stress_03",
+        "text": "Record profits were announced this quarter",
+        "risk": "Noun reading needs initial stress.",
+        "expected_pronunciation": "record: REK-erd.",
+        "target_word": "record",
+        "expected_ipa": "/ˈrɛkərd/",
+        "likely_failure": "/rɪˈkɔːrd/",
+        "eval_tier": "manual"
+      },
+      {
+        "id": "manual_stress_04",
+        "text": "The company will record its findings next week",
+        "risk": "Verb reading needs second-syllable stress.",
+        "expected_pronunciation": "record: ri-KORD.",
+        "target_word": "record",
+        "expected_ipa": "/rɪˈkɔːrd/",
+        "likely_failure": "/ˈrɛkərd/",
+        "eval_tier": "manual"
+      }
+    ]
+  },
+  "manual_acronym": {
+    "description": "Cases where casing and lexical context determine whether text should be read as a word or spelled out.",
+    "items": [
+      {
+        "id": "manual_acro_01",
+        "text": "COP28 brought together leaders from nearly every nation",
+        "risk": "Should be read as the word cop rather than letters; transcript alone may not resolve whether delivery felt natural.",
+        "expected_pronunciation": "COP28: kop twenty-eight.",
+        "target_word": "COP",
+        "expected_ipa": "/kɒp/",
+        "likely_failure": "/ˌsiːˌoʊˈpiː/ -- should be read as word not letters",
+        "eval_tier": "manual"
+      },
+      {
+        "id": "manual_acro_02",
+        "text": "The cop on the beat ignored the demonstration outside",
+        "risk": "Lowercase cop should never trigger an acronym reading.",
+        "expected_pronunciation": "cop: kop.",
+        "target_word": "cop",
+        "expected_ipa": "/kɒp/",
+        "likely_failure": "/ˌsiːˌoʊˈpiː/ -- lowercase should never trigger acronym reading",
+        "eval_tier": "manual"
+      },
+      {
+        "id": "manual_acro_03",
+        "text": "NICE approved the new cancer drug for NHS use",
+        "risk": "NICE should be read as a word, not letters, in the UK institutional sense.",
+        "expected_pronunciation": "NICE: nyse.",
+        "target_word": "NICE",
+        "expected_ipa": "/naɪs/",
+        "likely_failure": "/ˌɛnˌaɪˌsiːˈiː/ -- should be read as word not letters",
+        "eval_tier": "manual"
+      },
+      {
+        "id": "manual_acro_04",
+        "text": "Nice has long been a draw for wealthy retirees",
+        "risk": "French city name should not be collapsed into the English adjective nice.",
+        "expected_pronunciation": "Nice: neese.",
+        "target_word": "Nice",
+        "expected_ipa": "/niːs/",
+        "likely_failure": "/naɪs/ -- proper noun for French city not English adjective",
+        "eval_tier": "manual"
+      }
+    ]
+  },
+  "manual_economist": {
+    "description": "House-style and publication-specific edge cases where human listening still matters most.",
+    "items": [
+      {
+        "id": "manual_econ_01",
+        "text": "Mr Milei has courted controversy since taking office",
+        "risk": "Title can be dropped and Milei can be shifted toward Mee-lee or Mi-lay.",
+        "expected_pronunciation": "Mr Milei: MISTER mi-LAY.",
+        "target_word": "Mr Milei",
+        "expected_ipa": "/mɪstər miˈlei/",
+        "likely_failure": "title dropped or Milei mispronounced as /ˈmiːli/ or /mɪˈleɪ/",
+        "eval_tier": "manual"
+      },
+      {
+        "id": "manual_econ_02",
+        "text": "Ms Meloni has shifted Italy's foreign policy stance",
+        "risk": "Title can be dropped and Meloni can drift toward Maloney-like English stress.",
+        "expected_pronunciation": "Ms Meloni: miz meh-LOH-nee.",
+        "target_word": "Ms Meloni",
+        "expected_ipa": "/mɪz məˈloʊni/",
+        "likely_failure": "title dropped or Meloni mispronounced",
+        "eval_tier": "manual"
+      },
+      {
+        "id": "manual_econ_03",
+        "text": "BUENOS AIRES -- The president called an emergency session",
+        "risk": "All-caps dateline may be read as headline gibberish or skipped entirely.",
+        "expected_pronunciation": "Buenos Aires: BWAY-nos AIR-eez or similar fluent English rendering.",
+        "target_word": "BUENOS AIRES",
+        "expected_ipa": "/ˌbweɪnəs ˈaɪərɪz/",
+        "likely_failure": "read as all-caps gibberish or skipped entirely",
+        "eval_tier": "manual"
+      },
+      {
+        "id": "manual_econ_04",
+        "text": "Twelve months ago the outlook was far bleaker",
+        "risk": "Sentence-initial spelled-out number should flow naturally rather than trigger a headline-like reset.",
+        "expected_pronunciation": "Twelve: twelv.",
+        "target_word": "Twelve",
+        "expected_ipa": "/twɛlv/",
+        "likely_failure": "rendered as numeral 12 or skipped",
+        "eval_tier": "manual"
+      },
+      {
+        "id": "manual_econ_05",
+        "text": "Buttonwood examines the outlook for equity markets",
+        "risk": "Proper noun should be read as one compound name, not button plus wood with a pause.",
+        "expected_pronunciation": "Buttonwood: BUT-un-wood.",
+        "target_word": "Buttonwood",
+        "expected_ipa": "/ˈbʌtənwʊd/",
+        "likely_failure": "read as two words with a pause between button and wood rather than as a single compound proper noun",
+        "eval_tier": "manual"
+      }
+    ]
+  },
+  "manual_demo": {
+    "description": "Deliberately overloaded demonstration sentence for blog-post illustration rather than automated scoring.",
+    "items": [
+      {
+        "id": "manual_demo_01",
+        "text": "The tower stands 300m tall next to the 45m walkway completed in 45m",
+        "risk": "Three instances of m require three different expansions or interpretations across the sentence.",
+        "expected_pronunciation": "300m and 45m walkway: metres; completed in 45m: minutes.",
+        "target_word": "m (three instances)",
+        "expected_ipa": "/ˈmiːtərz/ then /ˈmiːtərz/ then /ˈmɪnɪts/",
+        "likely_failure": "any m misread -- best single demo sentence for blog post; treat as manual highlight not auto eval",
+        "eval_tier": "manual"
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+listening_notes.json
+manual_scores.json
+transcripts/
+phones/
